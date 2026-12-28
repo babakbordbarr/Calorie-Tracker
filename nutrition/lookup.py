@@ -13,6 +13,7 @@ from __future__ import annotations
 import csv
 import re
 import unicodedata
+from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -92,6 +93,62 @@ def lookup_fallback(query: str, min_score: int = 45) -> tuple[dict[str, Any] | N
     if matches and matches[0][0] >= min_score:
         return matches[0][1], matches[0][0]
     return None, 0
+
+
+# --- food search for the "Add by hand" page --------------------------------
+def _word_score(word: str, candidate: str, typo_ratio: float) -> float:
+    """How well one typed word fits one word of a food name, from 0 to 1."""
+    if word == candidate:
+        return 1.0
+    if candidate.startswith(word):
+        return 0.9
+    if len(word) < 3:
+        return 0.0
+    if word in candidate:
+        return 0.6
+    # Typing mistakes. The first letter must be right, so "rice" does not find "ice cream".
+    if word[0] == candidate[0]:
+        ratio = SequenceMatcher(None, word, candidate).ratio()
+        if ratio >= typo_ratio:
+            return ratio * 0.6
+    return 0.0
+
+
+def _search_score(query: str, food: dict[str, Any], typo_ratio: float) -> float:
+    """Score a food by its best name or alias. Every typed word must fit."""
+    best = 0.0
+    for candidate in [food["name"], *food["aliases"]]:
+        text = _norm(candidate)
+        if not text:
+            continue
+        scores = [max(_word_score(w, c, typo_ratio) for c in text.split()) for w in query.split()]
+        if min(scores) == 0:
+            continue
+        score = sum(scores) / len(scores)
+        if text == query:
+            score += 1.0
+        elif text.startswith(query):
+            score += 0.2
+        best = max(best, score)
+    return best
+
+
+def search_foods(query: str, limit: int = 50) -> list[dict[str, Any]]:
+    """Foods for a typed search, best first. Finds names, aliases and small typing mistakes.
+
+    Only for a person choosing from a list. The AI chat uses find_food(), which is stricter.
+    """
+    query = _norm(query)
+    if not query:
+        return []
+    # Allow bigger typing mistakes only when the careful search finds nothing.
+    for typo_ratio in (0.85, 0.8):
+        scored = [(_search_score(query, food, typo_ratio), food) for food in load_fallback()]
+        found = [pair for pair in scored if pair[0] > 0]
+        if found:
+            break
+    found.sort(key=lambda pair: (-pair[0], pair[1]["name"]))
+    return [food for _, food in found[:limit]]
 
 
 # --- Open Food Facts -------------------------------------------------------

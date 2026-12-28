@@ -93,9 +93,9 @@ Open http://localhost:8501.
 
 1. Sidebar: type a name (e.g. "Alex"), set a goal, click **Save goal**.
 2. Sidebar → **Add by hand** (the no-AI baseline).
-3. Pick "Chicken breast, cooked", grams 150 → **Add to meal**.
+3. Search "chicken breast", choose "Chicken breast, cooked", grams 150 → **Add to meal**.
 4. Change the grams in the cart to 200 → the kcal updates (this counts as 1 correction).
-5. Add "White rice, cooked" 180 g.
+5. Search "rice" and add "White rice, cooked" 180 g.
 6. **Save meal** → you should see a success line with time and correction count.
 7. Go back to **Today** → today's totals and the meal appear; **Delete this meal** works.
 
