@@ -1,6 +1,6 @@
 """Baseline logger — the no-AI comparison condition.
 
-Plain form: pick a food from the curated table, enter grams, save.
+Plain form: search a food in the curated table, enter grams, save.
 We record time-on-task and the number of corrections for the evaluation.
 """
 
@@ -13,7 +13,7 @@ import db
 from nutrition import lookup
 
 st.title("Add by hand")
-st.caption("Pick a food and enter the grams. No AI on this page: it is the comparison baseline.")
+st.caption("Search a food and enter the grams. No AI on this page: it is the comparison baseline.")
 
 user = st.session_state["user_name"]
 
@@ -42,49 +42,65 @@ def _reset() -> None:
     st.session_state.baseline_started = time.time()
 
 
-# --- food picker -----------------------------------------------------------
-foods = lookup.load_fallback()
-names = [f["name"] for f in foods]
+# --- food search -----------------------------------------------------------
+def _add_to_meal(food: dict, grams: float) -> None:
+    item = {
+        "id": uuid.uuid4().hex[:8],
+        "name": food["name"],
+        "grams": float(grams),
+        "per100": {k: food[k] for k in ("kcal", "protein", "carbs", "fat")},
+    }
+    _recalc(item)
+    st.session_state.baseline_cart.append(item)
+    st.session_state.baseline_search = ""  # ready for the next food
+
 
 st.subheader("Add a food")
-col_food, col_grams, col_add = st.columns([3, 1.4, 1.4], vertical_alignment="bottom")
+query = st.text_input(
+    "Search",
+    placeholder="Type a food, for example rice, and press Enter",
+    icon=":material/search:",
+    key="baseline_search",
+)
+matches = lookup.search_foods(query)
 
-with col_food:
-    selected_name = st.selectbox("Food", names, index=0)
-selected = next(f for f in foods if f["name"] == selected_name)
+if query.strip() and not matches:
+    st.info("No food found. Try a shorter word or another spelling.")
 
-with col_grams:
-    grams = st.number_input(
-        "Grams",
-        min_value=1.0,
-        max_value=2000.0,
-        value=float(selected["default_grams"]),
-        step=10.0,
-        format="%.0f",
-        key=f"pick_grams_{selected_name}",
-    )
+if matches:
+    by_name = {f["name"]: f for f in matches}
+    with st.container(height=280 if len(matches) > 6 else "content"):
+        selected_name = st.radio(
+            "Matching foods",
+            list(by_name),
+            format_func=lambda n: f"{n} · {by_name[n]['kcal']:.0f} kcal per 100 g",
+            key=f"pick_{query}",
+        )
+    selected = by_name[selected_name]
 
-preview = lookup.lookup_item(selected_name, grams, use_off=False)
-with col_add:
-    if st.button("Add to meal", type="primary", width="stretch"):
-        item = {
-            "id": uuid.uuid4().hex[:8],
-            "name": selected_name,
-            "grams": float(grams),
-            "per100": {
-                "kcal": selected["kcal"],
-                "protein": selected["protein"],
-                "carbs": selected["carbs"],
-                "fat": selected["fat"],
-            },
-        }
-        _recalc(item)
-        cart.append(item)
-        st.rerun()
+    col_grams, col_add = st.columns(2, vertical_alignment="bottom")
+    with col_grams:
+        grams = st.number_input(
+            "Grams",
+            min_value=1.0,
+            max_value=2000.0,
+            value=float(selected["default_grams"]),
+            step=10.0,
+            format="%.0f",
+            key=f"pick_grams_{selected_name}",
+        )
+    with col_add:
+        st.button(
+            "Add to meal",
+            type="primary",
+            width="stretch",
+            on_click=_add_to_meal,
+            args=(selected, grams),
+        )
 
-if preview:
+    preview = lookup.scale(selected, grams)
     st.caption(
-        f"Preview: {preview['kcal']:.0f} kcal · "
+        f"{selected_name}: {preview['kcal']:.0f} kcal · "
         f"P {preview['protein']:.1f} g · C {preview['carbs']:.1f} g · F {preview['fat']:.1f} g"
     )
 
