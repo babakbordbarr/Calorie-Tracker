@@ -1,0 +1,1001 @@
+name,aliases,kcal_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,default_grams,kcal_per_gram,category
+"White rice, cooked",rice|white rice|steamed rice,130,2.7,28.2,0.3,180,1.3,"Grains, rice and pasta"
+"Brown rice, cooked",brown rice,123,2.7,25.6,1.0,180,1.23,"Grains, rice and pasta"
+"Pasta, cooked",pasta|spaghetti|noodles|penne|fusilli,158,5.8,30.9,0.9,200,1.58,"Grains, rice and pasta"
+"Bread, white",white bread|toast|sandwich bread|bread,265,9.0,49.0,3.2,60,2.65,Bread and bakery
+"Bread, whole wheat",whole wheat bread|wholemeal bread|brown bread,247,13.0,41.0,3.4,60,2.47,Bread and bakery
+Bread roll,roll|bun|bread roll|semmel,310,10.0,55.0,6.0,80,3.1,Bread and bakery
+Baguette,baguette,274,9.0,55.0,1.5,80,2.74,Bread and bakery
+"Potato, boiled",potato|boiled potato|potatoes,87,1.9,20.1,0.1,200,0.87,Potatoes
+French fries,fries|french fries|pommes|chips (hot),312,3.4,41.4,14.7,150,3.12,Potatoes
+Oats,oats|oatmeal|porridge|haferflocken,389,16.9,66.3,6.9,50,3.89,Breakfast cereals
+"Egg, boiled",egg|boiled egg|eggs,155,12.6,1.1,10.6,55,1.55,Dairy and eggs
+Scrambled eggs,scrambled egg|scrambled eggs|omelette,149,10.0,1.6,11.0,120,1.49,Dairy and eggs
+"Chicken breast, cooked",chicken|chicken breast|grilled chicken,165,31.0,0.0,3.6,150,1.65,Meat and poultry
+"Chicken thigh, cooked",chicken thigh|chicken leg,209,26.0,0.0,10.9,150,2.09,Meat and poultry
+"Ground beef, cooked",ground beef|minced beef|beef mince,254,25.9,0.0,17.0,120,2.54,Meat and poultry
+Pork chop,pork|pork chop,231,26.0,0.0,14.0,150,2.31,Meat and poultry
+"Salmon, cooked",salmon|grilled salmon,208,20.4,0.0,13.4,150,2.08,Fish and seafood
+"Tuna, canned",tuna|canned tuna,116,25.5,0.0,0.8,100,1.16,Fish and seafood
+Shrimp,shrimp|prawns,99,24.0,0.2,0.3,100,0.99,Fish and seafood
+"Tofu, firm",tofu|bean curd,144,17.3,2.8,8.7,150,1.44,Legumes and soy
+"Lentils, cooked",lentils|dal,116,9.0,20.1,0.4,200,1.16,Legumes and soy
+"Chickpeas, cooked",chickpeas|garbanzo beans,164,8.9,27.4,2.6,150,1.64,Legumes and soy
+"Black beans, cooked",black beans|beans,132,8.9,23.7,0.5,150,1.32,Legumes and soy
+"Milk, whole",milk|whole milk,61,3.2,4.8,3.3,250,0.61,Dairy and eggs
+"Milk, skim",skim milk|low fat milk,34,3.4,5.0,0.1,250,0.34,Dairy and eggs
+"Yogurt, plain",yogurt|plain yogurt|natural yogurt|yoghurt|joghurt,61,3.5,4.7,3.3,150,0.61,Dairy and eggs
+"Greek yogurt, plain",greek yogurt|skyr,59,10.0,3.6,0.4,150,0.59,Dairy and eggs
+Cheddar cheese,cheddar|cheese,403,24.9,1.3,33.1,30,4.03,Dairy and eggs
+Mozzarella,mozzarella,280,27.5,3.1,17.1,30,2.8,Dairy and eggs
+Butter,butter,717,0.9,0.1,81.1,10,7.17,Dairy and eggs
+Olive oil,olive oil|oil,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Mayonnaise,mayo|mayonnaise,680,1.0,0.6,74.9,15,6.8,"Sauces, dressings and spreads"
+Apple,apple,52,0.3,13.8,0.2,150,0.52,Fruit
+Banana,banana,89,1.1,22.8,0.3,120,0.89,Fruit
+Orange,orange,47,0.9,11.8,0.1,150,0.47,Fruit
+Strawberries,strawberries|strawberry,32,0.7,7.7,0.3,100,0.32,Fruit
+Grapes,grapes,69,0.7,18.1,0.2,100,0.69,Fruit
+Blueberries,blueberries,57,0.7,14.5,0.3,100,0.57,Fruit
+Avocado,avocado,160,2.0,8.5,14.7,100,1.6,Fruit
+Tomato,tomato|tomatoes,18,0.9,3.9,0.2,100,0.18,Vegetables
+Cucumber,cucumber,15,0.7,3.6,0.1,100,0.15,Vegetables
+Lettuce,lettuce|salad|mixed salad,15,1.4,2.9,0.2,80,0.15,Vegetables
+Carrot,carrot|carrots,41,0.9,9.6,0.2,80,0.41,Vegetables
+Broccoli,broccoli,34,2.8,6.6,0.4,150,0.34,Vegetables
+Spinach,spinach,23,2.9,3.6,0.4,100,0.23,Vegetables
+Onion,onion,40,1.1,9.3,0.1,50,0.4,Vegetables
+Bell pepper,bell pepper|paprika|pepper (vegetable),31,1.0,6.0,0.3,100,0.31,Vegetables
+Mushrooms,mushrooms|mushroom,22,3.1,3.3,0.3,100,0.22,Vegetables
+"Sweet corn, cooked",corn|sweetcorn|maize,96,3.4,21.0,1.5,100,0.96,Vegetables
+"Peas, cooked",peas|green peas,84,5.4,15.6,0.4,100,0.84,Vegetables
+Sweet potato,sweet potato,86,1.6,20.1,0.1,200,0.86,Potatoes
+"Pizza, cheese",pizza|cheese pizza|margherita,266,11.0,33.0,10.0,250,2.66,"Meals, soups and fast food"
+Hamburger,hamburger|burger|cheeseburger,254,13.0,30.0,9.0,200,2.54,"Meals, soups and fast food"
+Ham and cheese sandwich,sandwich|ham sandwich|cheese sandwich,230,12.0,28.0,8.0,180,2.3,"Meals, soups and fast food"
+Croissant,croissant,406,8.2,45.8,21.0,70,4.06,Bread and bakery
+Milk chocolate,chocolate|chocolate bar,535,7.6,59.4,29.7,30,5.35,Sweets and desserts
+Cookie,cookie|biscuit|biscuits,480,5.0,64.0,22.0,30,4.8,Sweets and desserts
+Ice cream,ice cream,207,3.5,23.6,11.0,100,2.07,Sweets and desserts
+Sponge cake,cake|sponge cake,350,5.0,50.0,14.0,80,3.5,Sweets and desserts
+Potato chips,crisps|potato chips|chips,536,7.0,52.9,34.6,50,5.36,Snacks
+Peanuts,peanuts,567,25.8,16.1,49.2,30,5.67,Nuts and seeds
+Almonds,almonds,579,21.2,21.6,49.9,30,5.79,Nuts and seeds
+Walnuts,walnuts,654,15.2,13.7,65.2,30,6.54,Nuts and seeds
+Peanut butter,peanut butter,588,25.1,20.0,50.4,20,5.88,Nuts and seeds
+Honey,honey,304,0.3,82.4,0.0,20,3.04,"Sauces, dressings and spreads"
+Sugar,sugar,387,0.0,100.0,0.0,10,3.87,"Sauces, dressings and spreads"
+Jam,jam|marmalade,278,0.4,68.9,0.1,20,2.78,"Sauces, dressings and spreads"
+Coca-Cola,coke|coca cola|cola|soft drink,42,0.0,10.6,0.0,330,0.42,Drinks
+Coke Zero,coke zero|zero coke|diet coke|cola zero,0,0.0,0.0,0.0,330,0,Drinks
+Orange juice,orange juice|oj,45,0.7,10.4,0.2,250,0.45,Drinks
+Apple juice,apple juice,46,0.1,11.3,0.1,250,0.46,Drinks
+Beer,beer|lager,43,0.5,3.6,0.0,330,0.43,Drinks
+Red wine,wine|red wine,85,0.1,2.6,0.0,150,0.85,Drinks
+"Coffee, black",coffee|black coffee,2,0.1,0.0,0.0,200,0.02,Drinks
+Latte,latte|cappuccino|coffee with milk,55,3.0,4.5,3.0,250,0.55,Drinks
+Tea,tea|black tea,1,0.0,0.2,0.0,200,0.01,Drinks
+Water,water|sparkling water,0,0.0,0.0,0.0,250,0,Drinks
+Sushi roll,sushi|maki|sushi roll,150,5.0,30.0,1.0,180,1.5,"Meals, soups and fast food"
+"Ramen, cooked",ramen|instant noodles,138,5.0,25.0,2.0,300,1.38,"Meals, soups and fast food"
+Vegetable soup,soup|vegetable soup,40,1.0,7.0,1.0,300,0.4,"Meals, soups and fast food"
+Hummus,hummus,166,7.9,14.3,9.6,50,1.66,"Sauces, dressings and spreads"
+Falafel,falafel,333,13.3,31.8,17.8,100,3.33,"Meals, soups and fast food"
+Doner kebab,kebab|doner|döner|gyro,215,15.0,15.0,12.0,250,2.15,"Meals, soups and fast food"
+Chicken curry,curry|chicken curry,150,10.0,8.0,9.0,300,1.5,"Meals, soups and fast food"
+Fried rice,fried rice,163,5.0,24.0,5.0,250,1.63,"Meals, soups and fast food"
+Pancake,pancake|pancakes,227,6.4,28.3,8.9,100,2.27,Bread and bakery
+Cornflakes,cornflakes|cereal,357,7.5,84.1,0.4,40,3.57,Breakfast cereals
+Granola,granola|muesli,471,10.0,64.0,20.0,50,4.71,Breakfast cereals
+Protein bar,protein bar,350,30.0,40.0,8.0,60,3.5,Snacks
+Sausage,sausage|bratwurst,301,12.0,2.0,27.0,80,3.01,Sausages and cold cuts
+"Apple, Fuji",fuji apple,63,0.2,15.2,0.2,150,0.63,Fruit
+"Apple, Gala",gala apple,57,0.3,13.7,0.1,150,0.57,Fruit
+"Apple, Golden Delicious",golden delicious,57,0.3,13.6,0.2,150,0.57,Fruit
+"Apple, Granny Smith",granny smith|green apple,58,0.4,13.6,0.2,150,0.58,Fruit
+"Apple, Red Delicious",red delicious|red apple,59,0.3,14.1,0.2,150,0.59,Fruit
+"Apple, stewed",stewed apple|cooked apple|apfelkompott,53,0.3,13.6,0.4,150,0.53,Fruit
+"Applesauce, unsweetened",applesauce|apfelmus,42,0.2,11.3,0.1,120,0.42,Fruit
+Dried apple rings,dried apple|apple rings,243,0.9,65.9,0.3,30,2.43,Fruit
+Apricot,apricots|aprikose|marille,48,1.4,11.1,0.4,70,0.48,Fruit
+Dried apricots,dried apricot,241,3.4,62.6,0.5,30,2.41,Fruit
+Asian pear,nashi pear|nashi,42,0.5,10.7,0.2,150,0.42,Fruit
+Blackberries,blackberry|brombeeren,43,1.4,9.6,0.5,100,0.43,Fruit
+Dried blueberries,dried blueberry,317,2.5,80.0,2.5,30,3.17,Fruit
+Star fruit,starfruit|carambola,31,1.0,6.7,0.3,90,0.31,Fruit
+"Cherries, sweet",cherry|cherries|kirschen,63,1.1,16.0,0.2,120,0.63,Fruit
+"Cherries, sour",sour cherry|sour cherries|sauerkirschen,50,1.0,12.2,0.3,100,0.5,Fruit
+Dried cherries,dried cherry,333,1.3,80.5,0.7,30,3.33,Fruit
+Clementine,clementines,47,0.9,12.0,0.2,75,0.47,Fruit
+"Cranberries, fresh",cranberry|cranberries,46,0.5,12.0,0.1,50,0.46,Fruit
+Dried cranberries,craisins,308,0.2,82.8,1.1,30,3.08,Fruit
+Blackcurrants,blackcurrant|schwarze johannisbeeren,63,1.4,15.4,0.4,100,0.63,Fruit
+Redcurrants,redcurrant|red currants|johannisbeeren,56,1.4,13.8,0.2,100,0.56,Fruit
+"Dates, Medjool",medjool dates|date|dates|datteln,277,1.8,75.0,0.2,24,2.77,Fruit
+Durian,durian,147,1.5,27.1,5.3,100,1.47,Fruit
+"Figs, fresh",fig|figs|feigen,74,0.8,19.2,0.3,100,0.74,Fruit
+Dried figs,dried fig,249,3.3,63.9,0.9,30,2.49,Fruit
+"Goji berries, dried",goji|goji berries,349,14.3,77.1,0.4,20,3.49,Fruit
+Gooseberries,gooseberry|stachelbeeren,44,0.9,10.2,0.6,100,0.44,Fruit
+Grapefruit,grapefruits|pampelmuse,32,0.6,8.1,0.1,200,0.32,Fruit
+Guava,guavas,68,2.6,14.3,1.0,100,0.68,Fruit
+Jackfruit,jackfruit,95,1.7,23.3,0.6,150,0.95,Fruit
+Kiwi,kiwis|kiwifruit|kiwi fruit,61,1.1,14.7,0.5,75,0.61,Fruit
+Kumquats,kumquat,71,1.9,15.9,0.9,60,0.71,Fruit
+Lemon,lemons|zitrone,29,1.1,9.3,0.3,60,0.29,Fruit
+Lime,limes|limette,30,0.7,10.5,0.2,60,0.3,Fruit
+Lychee,lychees|litchi,66,0.8,16.5,0.4,100,0.66,Fruit
+Mango,mangos|mangoes,60,0.8,15.0,0.4,150,0.6,Fruit
+Dried mango,dried mangos,319,2.5,78.6,1.2,30,3.19,Fruit
+Cantaloupe melon,cantaloupe|melon|melone|zuckermelone,34,0.8,8.2,0.2,150,0.34,Fruit
+Honeydew melon,honeydew|honigmelone,36,0.5,9.1,0.1,150,0.36,Fruit
+Nectarine,nectarines|nektarine,44,1.1,10.6,0.3,140,0.44,Fruit
+Navel orange,navel oranges,49,0.9,12.5,0.2,150,0.49,Fruit
+Papaya,papayas,43,0.5,10.8,0.3,150,0.43,Fruit
+Passion fruit,passionfruit|maracuja,97,2.2,23.4,0.7,50,0.97,Fruit
+Peach,peaches|pfirsich,39,0.9,9.5,0.3,150,0.39,Fruit
+Pear,pears|birne,57,0.4,15.2,0.1,170,0.57,Fruit
+Persimmon,kaki|sharon fruit,70,0.6,18.6,0.2,150,0.7,Fruit
+Pineapple,ananas,50,0.5,13.1,0.1,150,0.5,Fruit
+"Pineapple, canned in juice",canned pineapple,60,0.5,15.6,0.1,120,0.6,Fruit
+"Plantain, ripe, raw",plantain|plantains,122,1.3,31.9,0.4,150,1.22,Fruit
+Plum,plums|pflaume|zwetschge,46,0.7,11.4,0.3,70,0.46,Fruit
+Prunes,prune|dried plums|dried plum|backpflaumen,240,2.2,63.9,0.4,40,2.4,Fruit
+Pomegranate,pomegranate seeds|granatapfel,83,1.7,18.7,1.2,100,0.83,Fruit
+Prickly pear,cactus fruit|kaktusfeige,41,0.7,9.6,0.5,100,0.41,Fruit
+Pomelo,pummelo,38,0.8,9.6,0.0,200,0.38,Fruit
+Raspberries,raspberry|himbeeren,52,1.2,11.9,0.7,100,0.52,Fruit
+Raisins,raisin|rosinen|sultanas,299,3.3,79.3,0.3,30,2.99,Fruit
+"Rhubarb, raw",rhubarb|rhabarber,21,0.9,4.5,0.2,100,0.21,Fruit
+"Rhubarb, stewed with sugar",stewed rhubarb|rhubarb compote,116,0.4,31.2,0.1,120,1.16,Fruit
+Tangerine,mandarin|mandarine|tangerines|mandarins,53,0.8,13.3,0.3,90,0.53,Fruit
+"Mandarin oranges, canned",canned mandarins,38,0.8,9.4,0.0,100,0.38,Fruit
+Watermelon,water melon|wassermelone,30,0.6,7.6,0.2,280,0.3,Fruit
+Physalis,cape gooseberry|groundcherry,53,1.9,11.2,0.7,50,0.53,Fruit
+"Fruit cocktail, canned",fruit cocktail|fruit salad|obstsalat,46,0.5,11.9,0.0,150,0.46,Fruit
+"Artichoke, cooked",artichoke|artichokes|artischocke,53,2.9,12.0,0.3,120,0.53,Vegetables
+Arugula,rocket|rucola,25,2.6,3.7,0.7,30,0.25,Vegetables
+"Asparagus, cooked",asparagus|spargel,22,2.4,4.1,0.2,150,0.22,Vegetables
+"Bamboo shoots, canned",bamboo shoots,19,1.7,3.2,0.4,80,0.19,Vegetables
+"Beetroot, cooked",beet|beets|beetroot|rote bete,44,1.7,10.0,0.2,100,0.44,Vegetables
+Bitter gourd,bitter melon|karela,17,1.0,3.7,0.2,100,0.17,Vegetables
+"Broccoli, cooked from frozen",frozen broccoli|cooked broccoli,28,3.1,5.4,0.1,150,0.28,Vegetables
+"Brussels sprouts, cooked",brussels sprouts|rosenkohl,36,2.6,7.1,0.5,150,0.36,Vegetables
+"Cabbage, raw",cabbage|white cabbage|weisskohl,25,1.3,5.8,0.1,100,0.25,Vegetables
+"Red cabbage, raw",red cabbage,31,1.4,7.4,0.2,100,0.31,Vegetables
+"Red cabbage, cooked",cooked red cabbage|rotkohl|blaukraut,29,1.5,6.9,0.1,150,0.29,Vegetables
+Savoy cabbage,savoy|wirsing,27,2.0,6.1,0.1,100,0.27,Vegetables
+Bok choy,pak choi|pak choy,13,1.5,2.2,0.2,100,0.13,Vegetables
+Napa cabbage,chinese cabbage|chinakohl,16,1.2,3.2,0.2,100,0.16,Vegetables
+Kimchi,kimchee,15,1.1,2.4,0.5,60,0.15,Vegetables
+Baby carrots,baby carrot,35,0.6,8.2,0.1,80,0.35,Vegetables
+"Carrots, cooked",cooked carrots|boiled carrots,35,0.8,8.2,0.2,150,0.35,Vegetables
+"Cassava, raw",cassava|yuca|manioc,160,1.4,38.1,0.3,150,1.6,Vegetables
+"Cauliflower, raw",raw cauliflower|cauliflower|blumenkohl,25,1.9,5.0,0.3,100,0.25,Vegetables
+"Cauliflower, cooked",cooked cauliflower|boiled cauliflower,23,1.8,4.1,0.5,150,0.23,Vegetables
+Celeriac,celery root|knollensellerie,42,1.5,9.2,0.3,100,0.42,Vegetables
+Celery,celery stalk|stangensellerie,14,0.7,3.0,0.2,50,0.14,Vegetables
+"Swiss chard, cooked",cooked chard,20,1.9,4.1,0.1,150,0.2,Vegetables
+Belgian endive,chicory|witloof|chicoree,17,0.9,4.0,0.1,80,0.17,Vegetables
+"Collard greens, cooked",collard greens,36,3.0,7.1,0.4,150,0.36,Vegetables
+"Sweet corn, canned",canned corn|canned sweetcorn|dosenmais,64,2.2,13.0,1.4,80,0.64,Vegetables
+"Creamed corn, canned",creamed corn|cream style corn,72,1.7,18.1,0.4,120,0.72,Vegetables
+Lamb's lettuce,corn salad|feldsalat|mache,21,2.0,3.6,0.4,50,0.21,Vegetables
+"Eggplant, cooked",eggplant|aubergine,35,0.8,8.7,0.2,150,0.35,Vegetables
+Endive,escarole|frisee,17,1.3,3.4,0.2,50,0.17,Vegetables
+Fennel,fennel bulb|fenchel,31,1.2,7.3,0.2,100,0.31,Vegetables
+Garlic,garlic clove|knoblauch,149,6.4,33.1,0.5,5,1.49,Vegetables
+Ginger root,ginger|fresh ginger|ingwer,80,1.8,17.8,0.8,5,0.8,Vegetables
+Pickled ginger,sushi ginger|gari,20,0.3,4.8,0.1,15,0.2,Vegetables
+"Green beans, cooked",green beans|string beans|grune bohnen,35,1.9,7.9,0.3,150,0.35,Vegetables
+"Hearts of palm, canned",hearts of palm|palm hearts,28,2.5,4.6,0.6,60,0.28,Vegetables
+Jerusalem artichoke,sunchoke|topinambur,73,2.0,17.4,0.0,100,0.73,Vegetables
+"Kale, raw",kale|raw kale,35,2.9,4.4,1.5,60,0.35,Vegetables
+"Kale, cooked",cooked kale|grunkohl,36,2.9,5.3,1.2,150,0.36,Vegetables
+Kohlrabi,kohl rabi,27,1.7,6.2,0.1,100,0.27,Vegetables
+"Leek, raw",leek|leeks|lauch,61,1.5,14.2,0.3,80,0.61,Vegetables
+Butterhead lettuce,butter lettuce|bibb lettuce|kopfsalat,13,1.4,2.2,0.2,80,0.13,Vegetables
+Romaine lettuce,romaine|cos lettuce|romersalat,17,1.2,3.3,0.3,80,0.17,Vegetables
+Iceberg lettuce,iceberg|eisbergsalat,14,0.9,3.0,0.1,80,0.14,Vegetables
+"Lima beans, cooked",lima beans|butter beans,123,6.8,23.6,0.3,150,1.23,Vegetables
+"Mixed vegetables, canned, drained",mixed vegetables|vegetables|gemuse,49,2.6,9.3,0.3,150,0.49,Vegetables
+Chanterelle mushrooms,chanterelles|pfifferlinge,32,1.5,6.9,0.5,80,0.32,Vegetables
+Cremini mushrooms,brown mushrooms|crimini,22,2.5,4.3,0.1,80,0.22,Vegetables
+"Mushrooms, canned",canned mushrooms,25,1.9,5.1,0.3,80,0.25,Vegetables
+Enoki mushrooms,enoki,37,2.7,7.8,0.3,50,0.37,Vegetables
+Oyster mushrooms,oyster mushroom,33,3.3,6.1,0.4,80,0.33,Vegetables
+Portobello mushroom,portobello|portabella,22,2.1,3.9,0.4,85,0.22,Vegetables
+Shiitake mushrooms,shiitake,34,2.2,6.8,0.5,60,0.34,Vegetables
+"White mushrooms, cooked",cooked mushrooms,28,2.2,5.3,0.5,100,0.28,Vegetables
+"Okra, cooked",cooked okra,22,1.9,4.5,0.2,100,0.22,Vegetables
+Green olives,green olive,145,1.0,3.8,15.3,30,1.45,Vegetables
+Black olives,olives|black olive|oliven,81,1.0,5.6,6.9,30,0.81,Vegetables
+Spring onions,scallions|green onions|spring onion,32,1.8,7.3,0.2,25,0.32,Vegetables
+"Onions, sauteed",fried onions|sauteed onions,123,1.0,7.9,10.8,50,1.23,Vegetables
+"Parsley, fresh",parsley|petersilie,36,3.0,6.3,0.8,5,0.36,Vegetables
+"Parsnip, cooked",cooked parsnips,71,1.3,17.0,0.3,150,0.71,Vegetables
+"Snow peas, raw",snow peas|sugar snap peas|zuckerschoten,42,2.8,7.6,0.2,80,0.42,Vegetables
+"Green peas, canned",canned peas,71,4.3,11.8,1.0,100,0.71,Vegetables
+Green bell pepper,green pepper|green bell peppers,20,0.9,4.6,0.2,100,0.2,Vegetables
+Red bell pepper,red pepper|red bell peppers,26,1.0,6.0,0.3,100,0.26,Vegetables
+Yellow bell pepper,yellow pepper|yellow bell peppers,27,1.0,6.3,0.2,100,0.27,Vegetables
+Jalapeno,jalapenos|jalapeno pepper,29,0.9,6.5,0.4,15,0.29,Vegetables
+Red chili pepper,chili|chili pepper|chilli,40,1.9,8.8,0.4,15,0.4,Vegetables
+Dill pickles,pickle|pickles|gherkin|essiggurke|gewurzgurke,12,0.5,2.4,0.3,40,0.12,Vegetables
+Sweet pickles,sweet pickle|bread and butter pickles,91,0.6,21.2,0.4,40,0.91,Vegetables
+"Pumpkin, cooked",cooked pumpkin,20,0.7,4.9,0.1,150,0.2,Vegetables
+"Pumpkin puree, canned",canned pumpkin|pumpkin puree,34,1.1,8.1,0.3,120,0.34,Vegetables
+Radicchio,radicchio salad,23,1.4,4.5,0.3,50,0.23,Vegetables
+Radishes,radish|radieschen,16,0.7,3.4,0.1,50,0.16,Vegetables
+Daikon radish,daikon|white radish|rettich,18,0.6,4.1,0.1,80,0.18,Vegetables
+Sauerkraut,sour cabbage,19,0.9,4.3,0.1,100,0.19,Vegetables
+"Spirulina, dried",spirulina|spirulina powder,290,57.5,23.9,7.7,5,2.9,Vegetables
+Nori seaweed,nori|seaweed,35,5.8,5.1,0.3,5,0.35,Vegetables
+Wakame seaweed,wakame,45,3.0,9.1,0.6,10,0.45,Vegetables
+Shallots,shallot|schalotten,72,2.5,16.8,0.1,25,0.72,Vegetables
+"Spinach, cooked from frozen",frozen spinach|cooked spinach,34,4.0,4.8,0.9,150,0.34,Vegetables
+"Zucchini, raw",zucchini|courgette,17,1.2,3.1,0.3,150,0.17,Vegetables
+"Zucchini, cooked",cooked zucchini|cooked courgette,15,1.1,2.7,0.4,150,0.15,Vegetables
+"Acorn squash, baked",baked acorn squash,56,1.1,14.6,0.1,150,0.56,Vegetables
+"Butternut squash, raw",butternut squash|butternut,45,1.0,11.7,0.1,100,0.45,Vegetables
+"Butternut squash, baked",baked butternut squash,40,0.9,10.5,0.1,150,0.4,Vegetables
+"Spaghetti squash, cooked",spaghetti squash,27,0.7,6.5,0.3,150,0.27,Vegetables
+Tomatillos,tomatillo,32,1.0,5.8,1.0,50,0.32,Vegetables
+"Crushed tomatoes, canned",crushed tomatoes|chopped tomatoes|passata,32,1.6,7.3,0.3,120,0.32,Vegetables
+"Whole tomatoes, canned",canned tomatoes|tinned tomatoes,16,0.8,3.5,0.3,120,0.16,Vegetables
+Sun-dried tomatoes,sundried tomatoes|dried tomatoes,258,14.1,55.8,3.0,20,2.58,Vegetables
+"Turnip, raw",turnip|turnips,28,0.9,6.4,0.1,100,0.28,Vegetables
+Water chestnuts,water chestnut,97,1.4,23.9,0.1,60,0.97,Vegetables
+Watercress,brunnenkresse,11,2.3,1.3,0.1,30,0.11,Vegetables
+"Yam, cooked",yam|yams,114,1.5,27.0,0.1,150,1.14,Vegetables
+Bean sprouts,mung bean sprouts|sprouts|sojasprossen,30,3.0,5.9,0.2,60,0.3,Vegetables
+"Baked potato, with skin",baked potato|jacket potato|ofenkartoffel,95,2.6,21.4,0.1,200,0.95,Potatoes
+"Potato, raw",raw potato,77,2.1,17.5,0.1,150,0.77,Potatoes
+Mashed potatoes with milk,mashed potato,83,1.9,17.6,0.6,200,0.83,Potatoes
+Mashed potatoes with butter,mashed potatoes|kartoffelpuree|kartoffelbrei,113,1.9,16.8,4.2,200,1.13,Potatoes
+Potatoes au gratin,potato gratin|au gratin potatoes|kartoffelgratin,134,5.1,11.3,7.6,200,1.34,Potatoes
+Scalloped potatoes,scalloped potato,88,2.9,10.8,3.7,200,0.88,Potatoes
+"Hash browns, homemade",hash browns|hash brown|rosti,265,3.0,35.1,12.5,120,2.65,Potatoes
+Potato pancakes,potato pancake|latkes|kartoffelpuffer|reibekuchen,268,6.1,27.8,14.8,100,2.68,Potatoes
+Potato salad,kartoffelsalat,143,2.7,11.2,8.2,200,1.43,Potatoes
+"Potato wedges, frozen",potato wedges|wedges,129,2.7,25.5,2.2,150,1.29,Potatoes
+Roasted potatoes,roast potatoes|bratkartoffeln,119,2.0,23.4,1.9,180,1.19,Potatoes
+Potato puffs,tater tots|potato croquettes|kroketten,333,3.6,39.7,18.7,100,3.33,Potatoes
+"Sweet potato, baked",baked sweet potato,90,2.0,20.7,0.2,180,0.9,Potatoes
+"Sweet potato, boiled",boiled sweet potato,76,1.4,17.7,0.1,180,0.76,Potatoes
+Sweet potato fries,sweet potato fries,182,2.2,35.6,8.9,130,1.82,Potatoes
+"Adzuki beans, cooked",adzuki beans|azuki beans,128,7.5,24.8,0.1,150,1.28,Legumes and soy
+"Baked beans, canned",baked beans,94,4.8,21.1,0.4,200,0.94,Legumes and soy
+"Black beans, canned",canned black beans,91,6.0,16.6,0.3,130,0.91,Legumes and soy
+"Fava beans, cooked",fava beans|broad beans|dicke bohnen,62,4.8,10.1,0.5,150,0.62,Legumes and soy
+"Kidney beans, cooked",kidney beans|red beans|kidneybohnen,127,8.7,22.8,0.5,150,1.27,Legumes and soy
+"Kidney beans, canned",canned kidney beans,84,5.2,14.5,0.6,130,0.84,Legumes and soy
+"Navy beans, cooked",navy beans|haricot beans,140,8.2,26.1,0.6,150,1.4,Legumes and soy
+"Pinto beans, cooked",pinto beans,143,9.0,26.2,0.7,150,1.43,Legumes and soy
+"White beans, cooked",white beans|cannellini beans|weisse bohnen,139,9.7,25.1,0.4,150,1.39,Legumes and soy
+"White beans, canned",canned white beans,114,7.3,21.2,0.3,130,1.14,Legumes and soy
+"Chickpeas, canned",canned chickpeas,138,7.0,22.9,2.5,130,1.38,Legumes and soy
+Chickpea flour,besan|gram flour,387,22.4,57.8,6.7,30,3.87,Legumes and soy
+"Black-eyed peas, cooked",black eyed peas|cowpeas,116,7.7,20.8,0.5,150,1.16,Legumes and soy
+Edamame,edamame beans,121,11.9,8.9,5.2,100,1.21,Legumes and soy
+"Lentils, dry",dry lentils,352,24.6,63.4,1.1,60,3.52,Legumes and soy
+"Red lentils, dry",red lentils|pink lentils,358,23.9,63.1,2.2,60,3.58,Legumes and soy
+"Mung beans, cooked",mung beans,105,7.0,19.2,0.4,150,1.05,Legumes and soy
+"Split peas, cooked",split peas|erbsenpuree,118,8.3,21.1,0.4,150,1.18,Legumes and soy
+"Refried beans, canned",refried beans,90,5.0,13.6,2.0,120,0.9,Legumes and soy
+Miso paste,miso,198,12.8,25.4,6.0,15,1.98,Legumes and soy
+Natto,fermented soybeans,211,19.4,12.7,11.0,50,2.11,Legumes and soy
+"Soybeans, roasted",roasted soybeans|soy nuts,469,38.6,30.2,25.4,30,4.69,Legumes and soy
+"Italian-style meatballs, frozen",frozen meatballs|meatballs|frikadelle,286,14.4,8.1,22.2,120,2.86,Legumes and soy
+Vegetarian meatballs,meatless meatballs|veggie meatballs,197,21.0,8.0,9.0,120,1.97,Legumes and soy
+Veggie patty,veggie burger patty|vegetarian burger patty,197,21.0,8.0,9.0,90,1.97,Legumes and soy
+Vegetarian sausage,veggie sausage|vegan sausage,255,20.3,8.1,18.2,75,2.55,Legumes and soy
+Vegetarian hot dog,veggie hot dog|meatless frankfurter,233,19.6,7.7,13.7,50,2.33,Legumes and soy
+Vegetarian bacon,vegan bacon|meatless bacon,309,11.7,5.3,29.5,30,3.09,Legumes and soy
+Vegetarian chicken nuggets,meatless chicken|vegan nuggets,234,21.3,8.5,12.8,100,2.34,Legumes and soy
+Tempeh,tempe,192,20.3,7.6,10.8,100,1.92,Legumes and soy
+"Tofu, regular",regular tofu,76,8.1,1.9,4.8,120,0.76,Legumes and soy
+"Tofu, soft",soft tofu|silken tofu,61,7.2,1.2,3.7,120,0.61,Legumes and soy
+"Tofu, extra firm",extra firm tofu,83,10.0,1.2,5.3,120,0.83,Legumes and soy
+"Tofu, fried",fried tofu|tofu puffs,270,18.8,8.9,20.2,80,2.7,Legumes and soy
+"Pearl barley, cooked",barley|pearl barley|graupen,123,2.3,28.2,0.4,180,1.23,"Grains, rice and pasta"
+"Buckwheat, cooked",buckwheat|kasha|buchweizen,92,3.4,19.9,0.6,180,0.92,"Grains, rice and pasta"
+"Bulgur, cooked",bulgur,83,3.1,18.6,0.2,180,0.83,"Grains, rice and pasta"
+"Cornmeal, whole-grain",cornmeal|polenta dry|maisgriess,362,8.1,76.9,3.6,40,3.62,"Grains, rice and pasta"
+Cornstarch,corn starch|speisestarke,381,0.3,91.3,0.1,10,3.81,"Grains, rice and pasta"
+"Couscous, cooked",couscous,112,3.8,23.2,0.2,180,1.12,"Grains, rice and pasta"
+"Couscous, dry",dry couscous,376,12.8,77.4,0.6,60,3.76,"Grains, rice and pasta"
+"Grits, cooked",grits|corn grits|polenta,65,1.2,13.9,0.4,200,0.65,"Grains, rice and pasta"
+"Millet, cooked",millet|hirse,119,3.5,23.7,1.0,180,1.19,"Grains, rice and pasta"
+"Oat bran, dry",oat bran|haferkleie,246,17.3,66.2,7.0,20,2.46,"Grains, rice and pasta"
+"Oatmeal, cooked with water",cooked oatmeal|oatmeal cooked|porridge with water,71,2.5,12.0,1.5,250,0.71,"Grains, rice and pasta"
+"Quinoa, cooked",quinoa,120,4.4,21.3,1.9,180,1.2,"Grains, rice and pasta"
+"Quinoa, dry",dry quinoa,368,14.1,64.2,6.1,60,3.68,"Grains, rice and pasta"
+"Rice flour, white",rice flour|reismehl,366,6.0,80.1,1.4,30,3.66,"Grains, rice and pasta"
+"Brown rice, dry",dry brown rice,367,7.5,76.3,3.2,60,3.67,"Grains, rice and pasta"
+"White rice, dry",dry rice|uncooked rice,365,7.1,80.0,0.7,60,3.65,"Grains, rice and pasta"
+"Sushi rice, cooked",short grain rice|sushi rice,130,2.4,28.7,0.2,180,1.3,"Grains, rice and pasta"
+"Sticky rice, cooked",sticky rice|glutinous rice,97,2.0,21.1,0.2,180,0.97,"Grains, rice and pasta"
+"Parboiled rice, cooked",parboiled rice,123,2.9,26.1,0.4,180,1.23,"Grains, rice and pasta"
+"Wild rice, cooked",wild rice,101,4.0,21.3,0.3,180,1.01,"Grains, rice and pasta"
+Rye flour,rye flour|roggenmehl,349,10.9,75.4,1.5,30,3.49,"Grains, rice and pasta"
+"Semolina, dry",semolina|griess,360,12.7,72.8,1.1,40,3.6,"Grains, rice and pasta"
+"Spelt, cooked",spelt|dinkel,127,5.5,26.4,0.9,180,1.27,"Grains, rice and pasta"
+Wheat bran,bran|weizenkleie,216,15.6,64.5,4.3,10,2.16,"Grains, rice and pasta"
+"Wheat flour, white",flour|all purpose flour|white flour|weizenmehl|mehl,364,10.3,76.3,1.0,30,3.64,"Grains, rice and pasta"
+Bread flour,strong flour|bread flour,361,12.0,72.5,1.7,30,3.61,"Grains, rice and pasta"
+Whole wheat flour,wholemeal flour|vollkornmehl,340,13.2,72.0,2.5,30,3.4,"Grains, rice and pasta"
+Wheat germ,wheatgerm|weizenkeime,360,23.2,51.8,9.7,10,3.6,"Grains, rice and pasta"
+"Pasta, dry",dry pasta|dry spaghetti,371,13.0,74.7,1.5,80,3.71,"Grains, rice and pasta"
+"Fresh pasta, cooked",fresh pasta,131,5.2,24.9,1.1,200,1.31,"Grains, rice and pasta"
+"Whole-wheat pasta, cooked",whole wheat pasta|wholemeal pasta|vollkornnudeln,149,6.0,30.1,1.7,200,1.49,"Grains, rice and pasta"
+"Gluten-free pasta, cooked",gluten free pasta,179,3.2,38.1,1.0,200,1.79,"Grains, rice and pasta"
+"Egg noodles, cooked",egg noodles|eiernudeln|bandnudeln,138,4.5,25.2,2.1,180,1.38,"Grains, rice and pasta"
+"Soba noodles, cooked",soba|buckwheat noodles,99,5.1,21.4,0.1,180,0.99,"Grains, rice and pasta"
+"Rice noodles, cooked",rice noodles|reisnudeln,108,1.8,24.0,0.2,180,1.08,"Grains, rice and pasta"
+"Glass noodles, dry",glass noodles|vermicelli|glasnudeln,331,0.1,82.3,0.1,50,3.31,"Grains, rice and pasta"
+"Cheese tortellini, fresh",tortellini|cheese tortellini,307,13.5,47.0,7.2,150,3.07,"Grains, rice and pasta"
+Cinnamon raisin bagel,raisin bagel,274,9.8,55.2,1.7,95,2.74,Bread and bakery
+Wheat bagel,bagel|bagels|whole wheat bagel,250,10.2,48.9,1.5,95,2.5,Bread and bakery
+"Biscuit, American-style",american biscuit|buttermilk biscuit,353,7.0,44.6,16.3,60,3.53,Bread and bakery
+Italian bread,italian bread,259,9.5,48.1,2.7,60,2.59,Bread and bakery
+Chapati,roti|chapati,297,11.3,46.4,7.5,60,2.97,Bread and bakery
+"Breadcrumbs, plain",breadcrumbs|bread crumbs|semmelbrosel|paniermehl,395,13.4,72.0,5.3,20,3.95,Bread and bakery
+Egg bread (challah),challah|egg bread,287,9.5,47.8,6.0,60,2.87,Bread and bakery
+French bread,vienna bread,272,10.8,51.9,2.4,60,2.72,Bread and bakery
+Multigrain bread,multigrain bread|mehrkornbrot,265,13.4,43.3,4.2,60,2.65,Bread and bakery
+Naan,naan bread|garlic naan,291,9.6,50.4,5.7,90,2.91,Bread and bakery
+Paratha,parathas,326,6.4,45.4,13.2,80,3.26,Bread and bakery
+"Pita bread, white",pita|pita bread|fladenbrot,275,9.1,55.7,1.2,60,2.75,Bread and bakery
+"Pita bread, whole wheat",whole wheat pita,262,9.8,55.9,1.7,60,2.62,Bread and bakery
+Pumpernickel bread,pumpernickel,250,8.7,47.5,3.1,60,2.5,Bread and bakery
+Raisin bread,raisin bread|rosinenbrot,274,7.9,52.3,4.4,60,2.74,Bread and bakery
+Rye bread,rye bread|roggenbrot|brot,259,8.5,48.3,3.3,60,2.59,Bread and bakery
+Breadsticks,breadstick|grissini,412,12.0,68.4,9.5,20,4.12,Bread and bakery
+Wheat bread,wheat bread|weizenbrot,274,10.7,47.5,4.5,60,2.74,Bread and bakery
+White toast,toasted white bread|toastbrot,290,9.0,54.5,4.0,50,2.9,Bread and bakery
+Whole wheat toast,wholemeal toast,305,9.2,56.4,5.9,50,3.05,Bread and bakery
+Gluten-free white bread,gluten free bread,248,4.3,45.8,5.2,60,2.48,Bread and bakery
+Focaccia,focaccia bread,249,8.8,35.8,7.9,80,2.49,Bread and bakery
+Garlic bread,knoblauchbrot,350,8.4,41.7,16.6,60,3.5,Bread and bakery
+Dinner roll,dinner rolls,310,10.9,52.0,6.5,45,3.1,Bread and bakery
+Whole wheat roll,wholemeal roll|vollkornbrotchen,266,8.7,51.1,4.7,60,2.66,Bread and bakery
+Hamburger bun,burger bun|hot dog bun,279,9.8,50.1,3.9,50,2.79,Bread and bakery
+Kaiser roll,hard roll|kaiserbrotchen,293,9.9,52.7,4.3,60,2.93,Bread and bakery
+English muffin,english muffins|toastie,227,8.9,44.2,1.7,57,2.27,Bread and bakery
+Cheese croissant,cheese croissant,414,9.2,47.0,20.9,70,4.14,Bread and bakery
+Croutons,crouton,407,11.9,73.5,6.6,15,4.07,Bread and bakery
+Corn tortilla,corn tortillas,218,5.7,44.6,2.9,30,2.18,Bread and bakery
+Flour tortilla,tortilla|flour tortillas|wrap bread,306,8.2,49.4,8.0,50,3.06,Bread and bakery
+Whole wheat tortilla,whole wheat wrap,310,9.8,45.9,9.8,50,3.1,Bread and bakery
+Taco shell,taco shells,476,6.4,63.5,21.8,15,4.76,Bread and bakery
+"Puff pastry, baked",puff pastry|blatterteig,558,7.4,45.7,38.5,60,5.58,Bread and bakery
+"Pie crust, baked",pie crust,527,6.4,47.5,34.6,30,5.27,Bread and bakery
+Blueberry muffin,blueberry muffins|muffin,375,4.5,53.0,16.1,110,3.75,Bread and bakery
+Corn muffin,cornbread|corn muffins,305,5.9,51.0,8.4,100,3.05,Bread and bakery
+Cinnamon Danish,danish|danish pastry,403,7.0,44.6,22.4,70,4.03,Bread and bakery
+"Chocolate doughnut, glazed",chocolate donut,417,4.5,57.4,19.9,60,4.17,Bread and bakery
+"Cake doughnut, plain",donut|doughnut|plain donut,434,5.3,47.1,24.9,60,4.34,Bread and bakery
+Glazed doughnut,glazed donut,421,6.1,47.9,22.7,60,4.21,Bread and bakery
+Cream-filled doughnut,cream filled donut,361,6.4,30.0,24.5,85,3.61,Bread and bakery
+Jelly doughnut,jelly donut|berliner|krapfen|pfannkuchen berliner,340,5.9,39.0,18.7,85,3.4,Bread and bakery
+Cinnamon roll,cinnamon bun|zimtschnecke|cinnamon rolls,372,6.2,50.9,16.4,80,3.72,Bread and bakery
+Blueberry pancakes,blueberry pancake,222,6.1,29.0,9.2,100,2.22,Bread and bakery
+Waffle,waffles|waffel,291,7.9,32.9,14.1,75,2.91,Bread and bakery
+Fruit toaster pastry,pop tart|pop tarts|toaster pastry,388,4.2,70.3,10.0,52,3.88,Bread and bakery
+French toast,french toast|armer ritter,229,7.7,25.0,10.8,130,2.29,Bread and bakery
+Banana bread,banana bread|bananenbrot,326,4.3,54.6,10.5,60,3.26,Bread and bakery
+Cheerios,cheerios,372,12.4,73.2,6.6,40,3.72,Breakfast cereals
+Bran flakes,bran flakes,328,9.9,80.5,2.1,40,3.28,Breakfast cereals
+Raisin bran,raisin bran,324,7.6,78.9,1.6,50,3.24,Breakfast cereals
+Shredded wheat,shredded wheat,337,11.4,79.0,2.0,45,3.37,Breakfast cereals
+Puffed rice,rice puffs,402,6.3,89.8,0.5,20,4.02,Breakfast cereals
+Puffed wheat,wheat puffs,364,14.7,79.6,1.2,20,3.64,Breakfast cereals
+"Granola, homemade",homemade granola|crunchy muesli,489,13.7,53.9,24.3,50,4.89,Breakfast cereals
+Chocolate puffed corn cereal,chocolate cereal|cocoa puffs|nesquik cereal,405,3.3,87.2,3.5,40,4.05,Breakfast cereals
+"Instant oatmeal, plain, dry",instant oats,362,11.9,69.5,6.9,40,3.62,Breakfast cereals
+"Cream of Wheat, cooked",cream of wheat|griessbrei with water,50,1.4,10.5,0.2,240,0.5,Breakfast cereals
+Fontina,fontina cheese,389,25.6,1.6,31.1,30,3.89,Dairy and eggs
+Blue cheese,blue cheese|blauschimmelkase,353,21.4,2.3,28.7,30,3.53,Dairy and eggs
+Brie,brie cheese,334,20.8,0.5,27.7,30,3.34,Dairy and eggs
+Camembert,camembert cheese,300,19.8,0.5,24.3,30,3,Dairy and eggs
+Cottage cheese,cottage cheese|huttenkase|korniger frischkase,98,11.1,3.4,4.3,150,0.98,Dairy and eggs
+"Cottage cheese, 2% fat",2 percent cottage cheese,81,10.5,4.8,2.3,150,0.81,Dairy and eggs
+"Cottage cheese, 1% fat",low fat cottage cheese,72,12.4,2.7,1.0,150,0.72,Dairy and eggs
+Cream cheese,philadelphia|frischkase,350,6.2,5.5,34.4,30,3.5,Dairy and eggs
+"Cream cheese, light",light cream cheese,208,7.9,6.7,16.7,30,2.08,Dairy and eggs
+Edam,edam cheese|edamer,357,25.0,1.4,28.6,30,3.57,Dairy and eggs
+Feta,feta cheese|schafskase,265,14.2,3.9,21.5,30,2.65,Dairy and eggs
+"Goat cheese, soft",goat cheese|ziegenkase,264,18.5,0.0,21.1,30,2.64,Dairy and eggs
+Gouda,gouda cheese,356,24.9,2.2,27.4,30,3.56,Dairy and eggs
+Gruyere,gruyere cheese|bergkase,413,29.8,0.4,32.3,30,4.13,Dairy and eggs
+Monterey Jack,monterey jack|monterey cheese,373,24.5,0.7,30.3,30,3.73,Dairy and eggs
+"Mozzarella, low-moisture",grated mozzarella,318,21.6,2.5,24.6,30,3.18,Dairy and eggs
+Muenster cheese,munster cheese|muenster,368,23.4,1.1,30.0,30,3.68,Dairy and eggs
+"Parmesan, hard",parmesan|parmesan cheese|parmigiano,392,35.8,3.2,25.0,15,3.92,Dairy and eggs
+Provolone,provolone cheese,351,25.6,2.1,26.6,30,3.51,Dairy and eggs
+"Ricotta, whole milk",ricotta,150,7.5,7.3,10.2,60,1.5,Dairy and eggs
+"Ricotta, part-skim",light ricotta,138,11.4,5.1,7.9,60,1.38,Dairy and eggs
+Romano cheese,pecorino|pecorino romano|romano,387,31.8,3.6,26.9,15,3.87,Dairy and eggs
+Roquefort,roquefort cheese,369,21.5,2.0,30.6,30,3.69,Dairy and eggs
+Swiss cheese,swiss cheese|emmental|emmentaler,393,27.0,1.4,31.0,30,3.93,Dairy and eggs
+Tilsit cheese,tilsit|tilsiter,340,24.4,1.9,26.0,30,3.4,Dairy and eggs
+Mexican cheese blend,grated cheese|shredded cheese,384,23.5,0.1,32.1,30,3.84,Dairy and eggs
+American cheese spread,cheese spread|schmelzkase,290,16.4,8.7,21.2,30,2.9,Dairy and eggs
+Processed Swiss cheese slice,swiss cheese slice|toast cheese,334,24.7,2.1,25.0,20,3.34,Dairy and eggs
+"Butter, salted",salted butter,717,0.9,0.1,81.1,10,7.17,Dairy and eggs
+Ghee,clarified butter|butterschmalz,900,0.0,0.0,100.0,10,9,Dairy and eggs
+Heavy cream,whipping cream|schlagsahne|sahne|cream,340,2.8,2.8,36.1,30,3.4,Dairy and eggs
+Coffee cream,light cream|kaffeesahne,195,3.0,3.7,19.1,15,1.95,Dairy and eggs
+Half and half,half and half,131,3.1,4.3,11.5,30,1.31,Dairy and eggs
+"Whipped cream, pressurized",whipped cream|spray cream,257,3.2,12.5,22.2,15,2.57,Dairy and eggs
+Sour cream,sour cream|saure sahne|schmand,198,2.4,4.6,19.4,30,1.98,Dairy and eggs
+"Sour cream, light",light sour cream,136,3.5,7.1,10.6,30,1.36,Dairy and eggs
+Eggnog,egg nog,88,4.6,8.1,4.2,250,0.88,Dairy and eggs
+Liquid coffee creamer,coffee creamer|creamer,71,0.8,9.1,3.5,15,0.71,Dairy and eggs
+"Milk, 2% fat",2 percent milk|semi skimmed milk|fettarme milch,50,3.3,4.8,2.0,250,0.5,Dairy and eggs
+"Milk, 1% fat",1 percent milk|lowfat milk,42,3.4,5.0,1.0,250,0.42,Dairy and eggs
+Goat milk,goats milk|ziegenmilch,69,3.6,4.5,4.1,250,0.69,Dairy and eggs
+Buttermilk,buttermilch,62,3.2,4.9,3.3,250,0.62,Dairy and eggs
+Chocolate milk,cocoa milk|schokomilch,83,3.2,10.3,3.4,250,0.83,Dairy and eggs
+"Hot chocolate, homemade",hot chocolate|cocoa|hot cocoa|kakao,77,3.5,10.7,2.3,250,0.77,Dairy and eggs
+Sweetened condensed milk,condensed milk,321,7.9,54.4,8.7,20,3.21,Dairy and eggs
+Evaporated milk,evaporated milk|kondensmilch,134,6.8,10.0,7.6,30,1.34,Dairy and eggs
+"Milk powder, whole",milk powder|whole milk powder,496,26.3,38.4,26.7,25,4.96,Dairy and eggs
+"Milk powder, skim",skim milk powder,362,36.2,52.0,0.8,25,3.62,Dairy and eggs
+Chocolate milkshake,chocolate shake,119,3.1,21.2,2.7,300,1.19,Dairy and eggs
+Vanilla milkshake,milkshake|milk shake|vanilla shake,112,3.9,17.8,3.0,300,1.12,Dairy and eggs
+"Yogurt, plain, low fat",low fat yogurt,63,5.3,7.0,1.6,150,0.63,Dairy and eggs
+"Greek yogurt, whole milk",full fat greek yogurt,97,9.0,4.0,5.0,150,0.97,Dairy and eggs
+"Greek yogurt, vanilla",vanilla greek yogurt,78,8.6,10.4,0.2,150,0.78,Dairy and eggs
+"Fruit yogurt, low fat",fruit yogurt|strawberry yogurt|fruchtjoghurt,102,4.4,19.1,1.1,150,1.02,Dairy and eggs
+"Vanilla yogurt, low fat",vanilla yogurt,85,4.9,13.8,1.3,150,0.85,Dairy and eggs
+Chocolate yogurt,chocolate yogurt,112,3.5,23.5,0.0,150,1.12,Dairy and eggs
+Kefir,kefir milk,43,3.8,4.8,1.0,250,0.43,Dairy and eggs
+"Egg, raw",raw egg|whole egg,143,12.6,0.7,9.5,55,1.43,Dairy and eggs
+"Egg, fried",fried egg|spiegelei,196,13.6,0.8,14.8,50,1.96,Dairy and eggs
+Omelet,omelet|omelett,154,10.6,0.6,11.7,120,1.54,Dairy and eggs
+"Egg, poached",poached egg,143,12.5,0.7,9.5,50,1.43,Dairy and eggs
+Egg white,egg whites|eiweiss,52,10.9,0.7,0.2,33,0.52,Dairy and eggs
+Egg yolk,egg yolks|eigelb,322,15.9,3.6,26.5,17,3.22,Dairy and eggs
+Duck egg,duck eggs,185,12.8,1.5,13.8,70,1.85,Dairy and eggs
+Quail egg,quail eggs,158,13.1,0.4,11.1,18,1.58,Dairy and eggs
+"Beef brisket, braised",brisket|rinderbrust,291,26.8,0.0,19.5,120,2.91,Meat and poultry
+"Beef pot roast, braised",pot roast|schmorbraten|rinderbraten,283,29.2,0.0,17.6,120,2.83,Meat and poultry
+"Beef stew meat, braised",stew beef|beef stew meat|gulaschfleisch,194,32.5,0.0,7.1,120,1.94,Meat and poultry
+"Beef short ribs, braised",short ribs|beef ribs,317,25.3,0.0,24.1,120,3.17,Meat and poultry
+"Flank steak, broiled",flank steak,202,27.6,0.0,9.3,150,2.02,Meat and poultry
+Beef tenderloin steak,filet mignon|beef fillet|rinderfilet,198,31.1,0.0,7.3,150,1.98,Meat and poultry
+"New York strip steak, grilled",strip steak|sirloin strip|rumpsteak|steak|beef steak,264,26.4,0.0,16.8,200,2.64,Meat and poultry
+"Rib eye steak, grilled",ribeye|rib eye|entrecote,208,28.4,0.5,10.3,200,2.08,Meat and poultry
+"Sirloin steak, broiled",sirloin|sirloin steak,188,30.3,0.0,6.6,200,1.88,Meat and poultry
+Skirt steak,skirt steak,245,29.4,0.0,14.2,150,2.45,Meat and poultry
+"Ground beef, 10% fat, cooked",lean ground beef,230,28.5,0.0,12.0,120,2.3,Meat and poultry
+"Ground beef, 5% fat, cooked",extra lean ground beef,193,29.2,0.0,7.6,120,1.93,Meat and poultry
+"Ground beef, 20% fat, raw",raw ground beef|raw minced beef,254,17.2,0.0,20.0,125,2.54,Meat and poultry
+"Beef liver, pan-fried",beef liver|liver|leber|rinderleber,175,26.5,5.2,4.7,120,1.75,Meat and poultry
+"Corned beef, cooked",corned beef brisket,251,18.2,0.5,19.0,100,2.51,Meat and poultry
+"Corned beef, canned",corned beef|canned corned beef,250,27.1,0.0,14.9,60,2.5,Meat and poultry
+Beef pastrami,pastrami,147,21.8,0.4,5.8,60,1.47,Meat and poultry
+Venison roast,venison|deer|hirsch|reh|wild,158,30.2,0.0,3.2,120,1.58,Meat and poultry
+Wild boar roast,wild boar|wildschwein,160,28.3,0.0,4.4,120,1.6,Meat and poultry
+"Goat meat, roasted",goat|goat meat,143,27.1,0.0,3.0,120,1.43,Meat and poultry
+"Rabbit, roasted",rabbit|kaninchen,197,29.1,0.0,8.1,120,1.97,Meat and poultry
+"Ground lamb, cooked",ground lamb|minced lamb,283,24.8,0.0,19.7,120,2.83,Meat and poultry
+"Leg of lamb, roasted",leg of lamb|lammkeule|lamb roast|lamb,258,25.6,0.0,16.5,120,2.58,Meat and poultry
+"Lamb loin chop, broiled",lamb chop|lamb chops|lammkotelett,316,25.2,0.0,23.1,120,3.16,Meat and poultry
+"Rack of lamb, roasted",rack of lamb|lammkarree,359,21.1,0.0,29.8,120,3.59,Meat and poultry
+"Lamb shoulder, roasted",lamb shoulder,269,22.7,0.0,19.1,120,2.69,Meat and poultry
+"Lamb shank, braised",lamb shank,243,28.4,0.0,13.5,150,2.43,Meat and poultry
+"Ground veal, cooked",ground veal,172,24.4,0.0,7.6,120,1.72,Meat and poultry
+Breaded veal cutlet,schnitzel|wiener schnitzel|veal schnitzel,216,28.4,9.8,6.3,150,2.16,Meat and poultry
+Veal roast,veal|kalbsbraten,150,28.1,0.0,3.4,120,1.5,Meat and poultry
+"Bacon, baked",bacon|speck,548,35.7,1.4,43.3,20,5.48,Meat and poultry
+"Bacon, raw",raw bacon,393,13.7,0.0,37.1,30,3.93,Meat and poultry
+Canadian bacon,canadian bacon|back bacon,146,28.3,1.8,2.8,50,1.46,Meat and poultry
+"Ham, roasted",roast ham|baked ham|kassler|kasseler,178,22.6,0.0,9.0,100,1.78,Meat and poultry
+"Ham, sliced",ham|sliced ham|schinken|kochschinken,164,16.6,3.6,8.8,30,1.64,Meat and poultry
+"Ham, sliced, lean",lean ham|light ham,107,16.9,0.7,4.0,30,1.07,Meat and poultry
+"Pork ribs, roasted",baby back ribs|ribs|pork ribs|rippchen,255,24.2,0.0,17.7,200,2.55,Meat and poultry
+"Ground pork, cooked",ground pork,301,27.1,0.0,21.4,120,3.01,Meat and poultry
+"Ground pork, raw",raw ground pork|mett,218,18.0,0.4,16.0,125,2.18,Meat and poultry
+"Pork belly, raw",pork belly|schweinebauch,518,9.3,0.0,53.0,100,5.18,Meat and poultry
+Pulled pork in BBQ sauce,pulled pork,168,13.2,18.7,4.4,150,1.68,Meat and poultry
+"Chicken breast, raw",raw chicken breast|raw chicken,148,29.5,0.0,3.4,150,1.48,Meat and poultry
+Rotisserie chicken breast,rotisserie chicken|grillhahnchen,175,26.4,0.1,7.7,150,1.75,Meat and poultry
+Rotisserie chicken thigh,rotisserie thigh,226,22.5,0.1,15.1,120,2.26,Meat and poultry
+Rotisserie chicken drumstick,drumstick|chicken drumstick,206,25.7,0.1,11.5,100,2.06,Meat and poultry
+Rotisserie chicken wing,chicken wing|chicken wings|wings,257,23.4,0.6,18.0,100,2.57,Meat and poultry
+"Roast chicken, with skin",roast chicken|whole chicken|brathahnchen,223,24.0,0.0,13.4,150,2.23,Meat and poultry
+"Roast chicken, without skin",skinless roast chicken,167,25.0,0.0,6.6,150,1.67,Meat and poultry
+"Duck breast, with skin",duck breast|entenbrust,202,24.5,0.0,10.9,160,2.02,Meat and poultry
+"Roast duck, with skin",duck|roast duck|ente,337,19.0,0.0,28.4,150,3.37,Meat and poultry
+"Roast goose, with skin",goose|roast goose|gans,305,25.2,0.0,21.9,150,3.05,Meat and poultry
+Quail,wachtel,227,25.1,0.0,14.1,110,2.27,Meat and poultry
+"Ground chicken, cooked",ground chicken|chicken mince,189,23.3,0.0,10.9,120,1.89,Meat and poultry
+"Chicken liver, pan-fried",chicken liver,172,25.8,1.1,6.4,100,1.72,Meat and poultry
+"Roast turkey, with skin",turkey|roast turkey|pute,189,28.6,0.1,7.4,150,1.89,Meat and poultry
+"Turkey breast, roasted",turkey breast|putenbrust,147,30.1,0.0,2.1,150,1.47,Meat and poultry
+"Ground turkey, cooked",ground turkey|turkey mince,203,27.4,0.0,10.4,120,2.03,Meat and poultry
+Turkey burger patty,turkey burger|turkey patty,207,25.9,0.0,11.5,110,2.07,Meat and poultry
+"Pork tenderloin, cooked",pork tenderloin|pork fillet|schweinefilet,143,26.2,0.0,3.5,150,1.43,Meat and poultry
+Pork loin roast,pork loin|pork roast|schweinebraten|roast pork,242,27.3,0.0,13.9,150,2.42,Meat and poultry
+"Pork shoulder, cooked",pork shoulder|schweineschulter,292,23.3,0.0,21.4,150,2.92,Meat and poultry
+"Pork spareribs, roasted",spareribs|spare ribs,361,20.9,0.0,30.9,200,3.61,Meat and poultry
+Roast leg of pork,fresh ham roast|pork leg,211,29.4,0.0,9.4,150,2.11,Meat and poultry
+"Roast beef, eye of round",roast beef|eye of round,163,29.6,0.0,4.1,120,1.63,Meat and poultry
+Blood sausage,black pudding|blutwurst,379,14.6,1.3,34.5,50,3.79,Sausages and cold cuts
+"Bockwurst, raw",bockwurst,301,14.0,3.0,25.9,100,3.01,Sausages and cold cuts
+"Bologna, beef and pork",bologna|baloney|lyoner|fleischwurst,308,15.2,5.5,24.6,30,3.08,Sausages and cold cuts
+"Bologna, turkey",turkey bologna,209,11.4,4.7,16.1,30,2.09,Sausages and cold cuts
+"Bratwurst, pork, cooked",pork bratwurst|rostbratwurst,333,13.7,2.9,29.2,100,3.33,Sausages and cold cuts
+"Bratwurst, veal",veal bratwurst|weisswurst,341,14.0,0.0,31.7,85,3.41,Sausages and cold cuts
+Liverwurst,liverwurst|liver sausage,326,14.1,2.2,28.5,30,3.26,Sausages and cold cuts
+"Chorizo, raw",chorizo,296,13.6,3.8,25.1,50,2.96,Sausages and cold cuts
+Chicken breast deli slices,sliced chicken breast|hahnchenbrustaufschnitt,98,17.4,2.9,1.9,30,0.98,Sausages and cold cuts
+Turkey breast deli slices,sliced turkey|turkey ham|putenbrustaufschnitt,106,14.8,2.2,3.8,30,1.06,Sausages and cold cuts
+Frankfurter,frankfurter sausage|hot dog sausage|wiener|wiener wurstchen|hot dog,290,10.3,4.2,25.8,50,2.9,Sausages and cold cuts
+"Italian sausage, cooked",italian sausage|salsiccia,324,18.4,1.9,26.4,85,3.24,Sausages and cold cuts
+"Kielbasa, grilled",kielbasa,337,12.5,5.0,29.7,85,3.37,Sausages and cold cuts
+Knackwurst,knockwurst|knacker,307,11.1,3.2,27.7,80,3.07,Sausages and cold cuts
+Mortadella,mortadella sausage,311,16.4,3.1,25.4,30,3.11,Sausages and cold cuts
+"Luncheon meat, pork, canned",spam|fruhstucksfleisch,334,12.5,2.1,30.3,50,3.34,Sausages and cold cuts
+Pepperoni,pepperoni sausage,504,19.3,1.2,46.3,30,5.04,Sausages and cold cuts
+Roast beef deli slices,sliced roast beef|roastbeef,115,18.6,0.6,3.7,30,1.15,Sausages and cold cuts
+"Salami, Italian",italian salami|salami,425,21.7,1.2,37.0,30,4.25,Sausages and cold cuts
+"Salami, dry",hard salami|dry salami,378,21.1,0.7,31.7,30,3.78,Sausages and cold cuts
+Summer sausage,cervelat|cervelatwurst|mettwurst,362,17.5,3.3,30.4,30,3.62,Sausages and cold cuts
+Smoked pork sausage,smoked sausage|mettenden,309,12.0,0.9,28.2,80,3.09,Sausages and cold cuts
+"Breakfast sausage, pork",breakfast sausage|pork sausage,325,18.5,1.4,27.3,75,3.25,Sausages and cold cuts
+"Turkey sausage, cooked",turkey sausage,196,23.9,0.0,10.4,85,1.96,Sausages and cold cuts
+"Vienna sausage, canned",vienna sausage|cocktail sausages,230,10.5,2.6,19.4,50,2.3,Sausages and cold cuts
+Smoked Polish sausage,kabanos,301,12.1,2.0,26.6,50,3.01,Sausages and cold cuts
+Liver pate,pate|leberpastete,319,14.2,1.5,28.0,30,3.19,Sausages and cold cuts
+Anchovies in oil,anchovies|anchovy|sardellen,210,28.9,0.0,9.7,20,2.1,Fish and seafood
+"Sea bass, cooked",sea bass|wolfsbarsch,124,23.6,0.0,2.6,150,1.24,Fish and seafood
+"Carp, cooked",carp|karpfen,162,22.9,0.0,7.2,150,1.62,Fish and seafood
+"Catfish, cooked",catfish|pangasius|wels,144,18.4,0.0,7.2,150,1.44,Fish and seafood
+Caviar,kaviar,264,24.6,4.0,17.9,15,2.64,Fish and seafood
+"Cod, cooked",cod|kabeljau|dorsch|fish|fisch,105,22.8,0.0,0.9,150,1.05,Fish and seafood
+"Eel, cooked",eel|unagi|aal,236,23.7,0.0,15.0,100,2.36,Fish and seafood
+Fish sticks,fish fingers|fischstabchen|fish stick,277,11.0,21.7,16.2,150,2.77,Fish and seafood
+"Flounder or sole, cooked",flounder|sole|plaice|scholle|seezunge,86,15.2,0.0,2.4,150,0.86,Fish and seafood
+"Haddock, cooked",haddock|schellfisch,90,20.0,0.0,0.6,150,0.9,Fish and seafood
+"Halibut, cooked",halibut|heilbutt,111,22.5,0.0,1.6,150,1.11,Fish and seafood
+"Herring, cooked",herring|hering,203,23.0,0.0,11.6,120,2.03,Fish and seafood
+Kippers,kipper|kippered herring|bucking,217,24.6,0.0,12.4,100,2.17,Fish and seafood
+Pickled herring,rollmops|matjes|bismarckhering,262,14.2,9.6,18.0,80,2.62,Fish and seafood
+"Mackerel, cooked",mackerel|makrele,262,23.9,0.0,17.8,120,2.62,Fish and seafood
+"Mahi-mahi, cooked",mahi mahi,109,23.7,0.0,0.9,150,1.09,Fish and seafood
+"Monkfish, cooked",monkfish|seeteufel,97,18.6,0.0,2.0,150,0.97,Fish and seafood
+"Ocean perch, cooked",redfish|rotbarsch,96,18.5,0.0,1.9,150,0.96,Fish and seafood
+"Pike, cooked",pike|hecht,113,24.7,0.0,0.9,150,1.13,Fish and seafood
+"Walleye, cooked",walleye|zander|pikeperch,119,24.5,0.0,1.6,150,1.19,Fish and seafood
+"Alaska pollock, cooked",pollock|alaska seelachs,87,19.4,0.0,1.0,150,0.866,Fish and seafood
+"Atlantic pollock, cooked",coley|saithe|seelachs,118,24.9,0.0,1.3,150,1.18,Fish and seafood
+Fish roe,roe|ikura|tobiko,143,22.3,1.5,6.4,15,1.43,Fish and seafood
+"Salmon, raw",raw salmon|lachs|salmon sashimi,208,20.4,0.0,13.4,125,2.08,Fish and seafood
+"Wild salmon, cooked",wild salmon|wildlachs,182,25.4,0.0,8.1,150,1.82,Fish and seafood
+Smoked salmon,lox|raucherlachs,117,18.3,0.0,4.3,50,1.17,Fish and seafood
+"Pink salmon, canned",canned salmon,129,19.7,0.0,5.0,100,1.29,Fish and seafood
+"Snapper, cooked",snapper|red snapper,128,26.3,0.0,1.7,150,1.28,Fish and seafood
+Surimi,crab sticks|surimi sticks,99,15.2,6.9,0.9,50,0.99,Fish and seafood
+"Swordfish, cooked",swordfish|schwertfisch,172,23.5,0.0,7.9,150,1.72,Fish and seafood
+"Tilapia, cooked",tilapia,128,26.2,0.0,2.7,150,1.28,Fish and seafood
+"Rainbow trout, cooked",trout|rainbow trout|forelle,168,23.8,0.0,7.4,150,1.68,Fish and seafood
+"Yellowfin tuna steak, cooked",tuna steak|fresh tuna|thunfischsteak,130,29.2,0.0,0.6,150,1.3,Fish and seafood
+"Tuna, canned in oil",tuna in oil,198,29.1,0.0,8.2,100,1.98,Fish and seafood
+"Tuna, light, canned in water",tuna in water|thunfisch,86,19.4,0.0,1.0,100,0.86,Fish and seafood
+Tuna salad,tuna salad|thunfischsalat,187,16.0,9.4,9.3,150,1.87,Fish and seafood
+"Turbot, cooked",turbot|steinbutt,122,20.6,0.0,3.8,150,1.22,Fish and seafood
+"Whiting, cooked",whiting|hake|seehecht,116,23.5,0.0,1.7,150,1.16,Fish and seafood
+Sardines in oil,sardines|sardine|sardinen,208,24.6,0.0,11.5,85,2.08,Fish and seafood
+"King crab, cooked",king crab,97,19.4,0.0,1.5,130,0.97,Fish and seafood
+Imitation crab,imitation crab meat,95,7.6,15.0,0.5,85,0.95,Fish and seafood
+"Blue crab, cooked",crab|crab meat|krabbe,83,17.9,0.0,0.7,100,0.83,Fish and seafood
+Crab cakes,crab cake,155,20.2,0.5,7.5,100,1.55,Fish and seafood
+"Lobster, cooked",lobster|hummer,89,19.0,0.0,0.9,120,0.89,Fish and seafood
+"Shrimp, breaded and fried",fried shrimp,242,21.4,11.5,12.3,100,2.42,Fish and seafood
+"Shrimp, raw",raw shrimp,85,20.1,0.0,0.5,100,0.85,Fish and seafood
+"Clams, cooked",clam|clams|venusmuscheln,148,25.6,5.1,2.0,85,1.48,Fish and seafood
+"Cuttlefish, cooked",cuttlefish|sepia,158,32.5,1.6,1.4,100,1.58,Fish and seafood
+"Mussels, cooked",mussels|miesmuscheln|mussel,172,23.8,7.4,4.5,100,1.72,Fish and seafood
+"Octopus, cooked",octopus|pulpo|oktopus,164,29.8,4.4,2.1,100,1.64,Fish and seafood
+"Oysters, raw",oyster|oysters|austern,51,5.7,2.7,1.7,85,0.51,Fish and seafood
+"Scallops, steamed",scallops|scallop|jakobsmuscheln,111,20.5,5.4,0.8,100,1.11,Fish and seafood
+"Squid, fried",calamari|fried calamari|tintenfischringe,175,17.9,7.8,7.5,100,1.75,Fish and seafood
+"Squid, raw",squid|tintenfisch,92,15.6,3.1,1.4,100,0.92,Fish and seafood
+Snails,escargot|snail|schnecken,90,16.1,2.0,1.4,50,0.9,Fish and seafood
+"Almonds, blanched",blanched almonds,590,21.4,18.7,52.5,30,5.9,Nuts and seeds
+Cashew butter,cashew butter,609,12.1,30.3,53.0,20,6.09,Nuts and seeds
+Almond butter,almond butter|mandelmus,614,21.0,18.8,55.5,20,6.14,Nuts and seeds
+Almond paste,marzipan|almond paste,458,9.0,47.8,27.7,30,4.58,Nuts and seeds
+Brazil nuts,brazil nut|paranuss,659,14.3,11.7,67.1,30,6.59,Nuts and seeds
+Cashews,cashew|cashews|cashew nuts,553,18.2,30.2,43.9,30,5.53,Nuts and seeds
+"Cashews, roasted, salted",roasted cashews|salted cashews,574,15.3,32.7,46.4,30,5.74,Nuts and seeds
+"Chestnuts, roasted",chestnut|chestnuts|maronen,245,3.2,53.0,2.2,80,2.45,Nuts and seeds
+"Coconut meat, raw",coconut|kokosnuss,354,3.3,15.2,33.5,45,3.54,Nuts and seeds
+Desiccated coconut,dried coconut|coconut flakes|kokosraspeln,660,6.9,23.7,64.5,15,6.6,Nuts and seeds
+"Coconut milk, canned",coconut milk|kokosmilch,197,2.0,2.8,21.3,100,1.97,Nuts and seeds
+Hazelnuts,hazelnut|haselnusse,628,15.0,16.7,60.8,30,6.28,Nuts and seeds
+Macadamia nuts,macadamia|macadamias,718,7.9,13.8,75.8,30,7.18,Nuts and seeds
+"Mixed nuts, roasted, salted",mixed nuts|nuts|nusse,572,23.3,23.1,47.5,30,5.72,Nuts and seeds
+Pecans,pecan|pecan nuts,691,9.2,13.9,72.0,30,6.91,Nuts and seeds
+Pine nuts,pinenuts|pinienkerne,673,13.7,13.1,68.4,15,6.73,Nuts and seeds
+Pistachios,pistachio|pistachios|pistazien,560,20.2,27.2,45.3,30,5.6,Nuts and seeds
+"Peanuts, dry-roasted, salted",roasted peanuts|salted peanuts|erdnusse,587,24.4,21.3,49.7,30,5.87,Nuts and seeds
+"Peanut butter, crunchy",crunchy peanut butter|chunky peanut butter,589,24.1,21.6,49.9,20,5.89,Nuts and seeds
+Chia seeds,chia,486,16.5,42.1,30.7,15,4.86,Nuts and seeds
+Flaxseed,flax seeds|linseed|leinsamen,534,18.3,28.9,42.2,15,5.34,Nuts and seeds
+"Hemp seeds, hulled",hemp seeds|hanfsamen,553,31.6,8.7,48.8,20,5.53,Nuts and seeds
+Pumpkin seeds,pumpkin seed|kurbiskerne|pepitas,559,30.2,10.7,49.1,30,5.59,Nuts and seeds
+Sesame seeds,sesame|sesam,573,17.7,23.5,49.7,10,5.73,Nuts and seeds
+Tahini,sesame paste|tahin,595,17.0,21.2,53.8,15,5.95,Nuts and seeds
+Sunflower seeds,sunflower seed|sonnenblumenkerne,584,20.8,20.0,51.5,30,5.84,Nuts and seeds
+Trail mix,trail mix|studentenfutter,462,13.8,44.9,29.4,40,4.62,Nuts and seeds
+Avocado oil,avocado oil,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Canola oil,canola oil|rapeseed oil|rapsol,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Coconut oil,coconut oil|kokosol,892,0.0,0.0,99.1,10,8.92,Fats and oils
+Flaxseed oil,linseed oil|leinol,884,0.1,0.0,100.0,10,8.84,Fats and oils
+Grapeseed oil,grapeseed oil,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Peanut oil,peanut oil,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Sesame oil,sesame oil|sesamol,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Sunflower oil,sunflower oil|sonnenblumenol,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Walnut oil,walnut oil,884,0.0,0.0,100.0,10,8.84,Fats and oils
+Lard,schmalz|schweineschmalz,902,0.0,0.0,100.0,10,9.02,Fats and oils
+"Vegetable oil spread, 60% fat",vegetable spread|margarine spread,533,0.2,0.9,59.8,10,5.33,Fats and oils
+Margarine,margarine,713,0.2,0.8,80.2,10,7.13,Fats and oils
+Light margarine spread,light margarine|halbfettmargarine,337,0.0,2.0,36.4,10,3.37,Fats and oils
+"Mayonnaise, light",light mayo|light mayonnaise,238,0.4,9.2,22.2,15,2.38,"Sauces, dressings and spreads"
+Ketchup,ketchup|catsup|tomato ketchup,101,1.0,27.4,0.1,15,1.01,"Sauces, dressings and spreads"
+Mustard,yellow mustard|senf,60,3.7,5.8,3.3,10,0.6,"Sauces, dressings and spreads"
+Horseradish,prepared horseradish|meerrettich,48,1.2,11.3,0.7,10,0.48,"Sauces, dressings and spreads"
+Barbecue sauce,bbq sauce|barbecue sauce,172,0.8,40.8,0.6,30,1.72,"Sauces, dressings and spreads"
+Cheese sauce,cheese sauce|kasesauce,174,6.7,6.8,13.3,60,1.74,"Sauces, dressings and spreads"
+Fish sauce,fish sauce|fischsauce,35,5.1,3.6,0.0,10,0.35,"Sauces, dressings and spreads"
+Hoisin sauce,hoisin,220,3.3,44.1,3.4,20,2.2,"Sauces, dressings and spreads"
+White sauce,bechamel|white sauce,147,3.8,9.2,10.6,60,1.47,"Sauces, dressings and spreads"
+Sriracha,sriracha sauce|chili sauce,93,1.9,19.2,0.9,10,0.93,"Sauces, dressings and spreads"
+Oyster sauce,oyster sauce|austernsauce,51,1.4,10.9,0.3,15,0.51,"Sauces, dressings and spreads"
+Tomato pasta sauce,marinara|pasta sauce|spaghetti sauce|tomatensauce,50,1.4,7.4,1.6,125,0.5,"Sauces, dressings and spreads"
+Peanut sauce,satay sauce|peanut sauce,257,6.3,22.0,16.0,40,2.57,"Sauces, dressings and spreads"
+Pesto,pesto sauce|basil pesto,418,9.8,10.1,37.6,30,4.18,"Sauces, dressings and spreads"
+Hot sauce,tabasco|hot pepper sauce,11,0.5,1.8,0.4,5,0.11,"Sauces, dressings and spreads"
+Salsa,salsa sauce|tomato salsa,29,1.5,6.6,0.2,60,0.29,"Sauces, dressings and spreads"
+Sweet and sour sauce,sweet and sour sauce|suss sauer sauce,154,0.3,38.2,0.0,30,1.54,"Sauces, dressings and spreads"
+Tartar sauce,tartare sauce|remoulade,211,1.0,13.3,16.7,30,2.11,"Sauces, dressings and spreads"
+Teriyaki sauce,teriyaki,89,5.9,15.6,0.0,20,0.89,"Sauces, dressings and spreads"
+Worcestershire sauce,worcester sauce,77,0.0,19.2,0.0,5,0.77,"Sauces, dressings and spreads"
+Soy sauce,soy sauce|soya sauce|sojasauce,53,8.1,4.9,0.6,15,0.53,"Sauces, dressings and spreads"
+"Tomato sauce, canned",tomato sauce,24,1.2,5.3,0.3,60,0.24,"Sauces, dressings and spreads"
+Tomato paste,tomato paste|tomatenmark,82,4.3,18.9,0.5,15,0.82,"Sauces, dressings and spreads"
+Beef gravy,gravy|bratensauce|beef gravy,53,3.8,4.8,2.4,60,0.53,"Sauces, dressings and spreads"
+Blue cheese dressing,blue cheese dressing,484,1.4,4.8,51.1,30,4.84,"Sauces, dressings and spreads"
+Caesar dressing,caesar dressing,542,2.2,3.3,57.9,30,5.42,"Sauces, dressings and spreads"
+French dressing,french dressing,419,0.9,18.8,39.1,30,4.19,"Sauces, dressings and spreads"
+Vinaigrette,oil and vinegar dressing|vinaigrette|salad dressing|dressing,449,0.0,2.5,50.1,20,4.49,"Sauces, dressings and spreads"
+Honey mustard dressing,honey mustard,464,0.9,23.3,40.8,30,4.64,"Sauces, dressings and spreads"
+Italian dressing,italian dressing,240,0.4,12.1,21.1,30,2.4,"Sauces, dressings and spreads"
+Ranch dressing,ranch|ranch dressing,430,1.3,5.9,44.5,30,4.3,"Sauces, dressings and spreads"
+Thousand Island dressing,thousand island|cocktail dressing,379,1.1,14.6,35.1,30,3.79,"Sauces, dressings and spreads"
+Balsamic vinegar,balsamic|balsamico,88,0.5,17.0,0.0,10,0.88,"Sauces, dressings and spreads"
+Apple cider vinegar,cider vinegar|apfelessig,21,0.0,0.9,0.0,10,0.21,"Sauces, dressings and spreads"
+White vinegar,vinegar|essig,18,0.0,0.0,0.0,10,0.18,"Sauces, dressings and spreads"
+Capers,caper|kapern,23,2.4,4.9,0.9,10,0.23,"Sauces, dressings and spreads"
+Cranberry sauce,cranberry sauce,159,0.9,40.4,0.2,40,1.59,"Sauces, dressings and spreads"
+Chocolate hazelnut spread,nutella|hazelnut spread|nussnougatcreme,539,5.4,62.4,29.7,20,5.39,"Sauces, dressings and spreads"
+Orange marmalade,orange marmalade,246,0.3,66.3,0.0,20,2.46,"Sauces, dressings and spreads"
+Apricot jam,apricot jam|aprikosenmarmelade,242,0.7,64.4,0.2,20,2.42,"Sauces, dressings and spreads"
+Fruit jelly,jelly|fruit jelly|gelee,266,0.2,70.0,0.0,20,2.66,"Sauces, dressings and spreads"
+Maple syrup,maple syrup|ahornsirup,260,0.0,67.0,0.1,20,2.6,"Sauces, dressings and spreads"
+Agave syrup,agave|agave nectar|agavendicksaft,310,0.1,76.4,0.5,15,3.1,"Sauces, dressings and spreads"
+Molasses,treacle|melasse,290,0.0,74.7,0.1,15,2.9,"Sauces, dressings and spreads"
+Pancake syrup,table syrup,234,0.0,61.5,0.0,30,2.34,"Sauces, dressings and spreads"
+Chocolate syrup,chocolate syrup|chocolate sauce,279,2.1,65.1,1.1,20,2.79,"Sauces, dressings and spreads"
+Caramel topping,caramel sauce|karamellsauce,216,1.2,57.0,0.0,20,2.16,"Sauces, dressings and spreads"
+Brown sugar,brown sugar|brauner zucker,380,0.1,98.1,0.0,10,3.8,"Sauces, dressings and spreads"
+Powdered sugar,icing sugar|puderzucker,389,0.0,99.8,0.0,10,3.89,"Sauces, dressings and spreads"
+Raw cane sugar,cane sugar|turbinado sugar|rohrzucker,399,0.0,99.8,0.0,10,3.99,"Sauces, dressings and spreads"
+Wasabi paste,wasabi,292,2.2,46.1,10.9,5,2.92,"Sauces, dressings and spreads"
+"Basil, fresh",basil|basilikum,23,3.2,2.7,0.6,5,0.23,Herbs and spices
+Caraway seeds,caraway|kummel,333,19.8,49.9,14.6,2,3.33,Herbs and spices
+Chives,schnittlauch,30,3.3,4.4,0.7,5,0.3,Herbs and spices
+"Cinnamon, ground",cinnamon|zimt,247,4.0,80.6,1.2,2,2.47,Herbs and spices
+"Cilantro, fresh",cilantro|coriander|koriander,23,2.1,3.7,0.5,5,0.23,Herbs and spices
+Cumin seeds,cumin|kreuzkummel,375,17.8,44.2,22.3,2,3.75,Herbs and spices
+Curry powder,curry powder|currypulver,325,14.3,55.8,14.0,2,3.25,Herbs and spices
+"Dill, fresh",dill,43,3.5,7.0,1.1,5,0.43,Herbs and spices
+Garlic powder,garlic powder,331,16.6,72.7,0.7,2,3.31,Herbs and spices
+"Ginger, ground",ground ginger,335,9.0,71.6,4.2,2,3.35,Herbs and spices
+"Mint, fresh",mint|peppermint|minze,70,3.8,14.9,0.9,5,0.7,Herbs and spices
+"Oregano, dried",oregano,265,9.0,68.9,4.3,1,2.65,Herbs and spices
+Paprika powder,paprika powder|paprikapulver,282,14.1,54.0,12.9,2,2.82,Herbs and spices
+Black pepper,pepper|black pepper|pfeffer,251,10.4,64.0,3.3,1,2.51,Herbs and spices
+Poppy seeds,poppy seed|mohn,525,18.0,28.1,41.6,5,5.25,Herbs and spices
+"Rosemary, dried",rosemary|rosmarin,331,4.9,64.1,15.2,1,3.31,Herbs and spices
+"Thyme, dried",thyme|thymian,276,9.1,63.9,7.4,1,2.76,Herbs and spices
+Turmeric,kurkuma,312,9.7,67.1,3.3,2,3.12,Herbs and spices
+Baking powder,backpulver,53,0.0,27.7,0.0,3,0.53,Herbs and spices
+Dry yeast,yeast|trockenhefe,325,40.4,41.2,7.6,7,3.25,Herbs and spices
+"Cocoa powder, unsweetened",cocoa powder|kakaopulver,228,19.6,57.9,13.7,5,2.28,Herbs and spices
+"Pizza, pepperoni, thin crust",thin pepperoni pizza,331,14.0,29.0,17.6,250,3.31,"Meals, soups and fast food"
+"Pizza, pepperoni",pepperoni pizza|salami pizza|pizza salami,282,11.7,32.0,11.9,250,2.82,"Meals, soups and fast food"
+"Pizza, meat and vegetable",supreme pizza|pizza speciale,244,11.0,25.4,10.9,250,2.44,"Meals, soups and fast food"
+"Pizza, cheese, frozen",frozen pizza|tiefkuhlpizza,268,10.4,29.0,12.3,250,2.68,"Meals, soups and fast food"
+Big Mac,big mac,257,11.8,20.1,15.0,215,2.57,"Meals, soups and fast food"
+McDonald's Cheeseburger,mcdonalds cheeseburger,263,13.0,27.8,11.8,119,2.63,"Meals, soups and fast food"
+McDonald's Hamburger,mcdonalds hamburger,264,12.9,30.3,10.1,105,2.64,"Meals, soups and fast food"
+Quarter Pounder with Cheese,quarter pounder|hamburger royal,258,14.6,20.0,14.2,199,2.58,"Meals, soups and fast food"
+Chicken McNuggets,mcnuggets|chicken mcnuggets,302,15.8,15.1,19.8,96,3.02,"Meals, soups and fast food"
+Filet-O-Fish,filet o fish,282,11.3,26.4,14.6,142,2.82,"Meals, soups and fast food"
+McChicken,mcchicken,273,10.4,28.0,13.2,147,2.73,"Meals, soups and fast food"
+McDonald's French Fries,mcdonalds fries,323,3.4,42.6,15.5,117,3.23,"Meals, soups and fast food"
+Egg McMuffin,egg mcmuffin,228,13.6,21.7,9.7,135,2.28,"Meals, soups and fast food"
+McFlurry with Oreo,mcflurry,165,4.0,25.6,5.7,285,1.65,"Meals, soups and fast food"
+Whopper,burger king whopper,233,10.7,18.6,12.8,290,2.33,"Meals, soups and fast food"
+Whopper with cheese,cheese whopper,250,11.2,16.7,15.3,315,2.5,"Meals, soups and fast food"
+KFC Original Recipe chicken breast,kfc breast|kfc chicken,231,21.9,6.3,13.1,160,2.31,"Meals, soups and fast food"
+Subway turkey breast sub,subway turkey|subway sandwich,147,9.1,22.4,2.3,220,1.47,"Meals, soups and fast food"
+Subway tuna sub,subway tuna,221,12.3,16.0,12.0,240,2.21,"Meals, soups and fast food"
+Cheeseburger with vegetables,cheeseburger with salad,254,13.1,25.0,11.5,160,2.54,"Meals, soups and fast food"
+Double cheeseburger,double cheeseburger,282,16.2,18.0,16.2,190,2.82,"Meals, soups and fast food"
+"Hamburger, large",large hamburger|quarter pound burger,256,15.7,22.1,11.6,200,2.56,"Meals, soups and fast food"
+Crispy chicken sandwich,chicken burger|crispy chicken burger|chicken sandwich,276,10.9,27.4,13.6,220,2.76,"Meals, soups and fast food"
+Grilled chicken sandwich,grilled chicken burger,182,17.3,16.8,4.6,220,1.82,"Meals, soups and fast food"
+Fish sandwich with tartar sauce,fish burger|fischbrotchen|fish sandwich,257,10.3,26.7,12.5,180,2.57,"Meals, soups and fast food"
+Grilled chicken wrap,wrap|grilled chicken wrap,222,13.8,18.4,10.3,140,2.22,"Meals, soups and fast food"
+Roast beef sandwich,roast beef sandwich,244,15.2,22.2,10.3,150,2.44,"Meals, soups and fast food"
+Ham sub sandwich,ham sub,151,9.1,22.9,2.5,200,1.51,"Meals, soups and fast food"
+Cold cut sub sandwich,italian sub|cold cut sub,213,10.5,20.4,10.0,220,2.13,"Meals, soups and fast food"
+Meatball sub sandwich,meatball sub|meatball sandwich,219,9.8,26.0,8.5,220,2.19,"Meals, soups and fast food"
+Tuna sub sandwich,tuna sandwich|tuna sub,218,12.3,16.0,12.0,230,2.18,"Meals, soups and fast food"
+Turkey sub sandwich,turkey sandwich|turkey sub,147,9.1,22.4,2.3,200,1.47,"Meals, soups and fast food"
+BLT sandwich,blt|bacon sandwich,205,10.1,26.7,6.4,165,2.05,"Meals, soups and fast food"
+"Croissant with egg, cheese and ham",ham and cheese croissant|ham croissant,261,12.5,19.0,15.0,150,2.61,"Meals, soups and fast food"
+Breakfast burrito,breakfast burrito,277,11.1,23.0,15.6,180,2.77,"Meals, soups and fast food"
+"Burrito, beans and beef",beef burrito|burrito,191,11.5,19.5,7.5,230,1.91,"Meals, soups and fast food"
+"Burrito, beans and cheese",bean and cheese burrito,205,7.4,31.2,6.1,200,2.05,"Meals, soups and fast food"
+"Beef taco, hard shell",taco|tacos|beef taco,226,8.9,19.9,12.7,100,2.26,"Meals, soups and fast food"
+"Beef taco, soft",soft taco,206,9.3,20.2,9.8,100,2.06,"Meals, soups and fast food"
+"Chicken taco, soft",chicken taco,189,13.3,19.7,6.4,100,1.89,"Meals, soups and fast food"
+Nachos with cheese,nachos with cheese|cheese nachos,343,4.3,34.9,21.5,150,3.43,"Meals, soups and fast food"
+"Nachos with cheese, beans and beef",loaded nachos|nachos supreme,219,6.2,21.4,12.5,250,2.19,"Meals, soups and fast food"
+"Quesadilla, chicken",chicken quesadilla,294,15.1,24.0,15.3,180,2.94,"Meals, soups and fast food"
+"Quesadilla, cheese",quesadilla|cheese quesadilla,368,15.9,24.1,23.1,150,3.68,"Meals, soups and fast food"
+"Enchilada, cheese",enchilada|enchiladas|cheese enchilada,273,11.2,15.5,18.5,200,2.73,"Meals, soups and fast food"
+"Tamale, pork",tamale|tamales,174,7.4,15.8,9.0,150,1.74,"Meals, soups and fast food"
+Arepa,arepas,219,5.5,37.1,5.4,100,2.19,"Meals, soups and fast food"
+"Empanada, beef",empanada|empanadas,335,11.3,31.2,18.4,90,3.35,"Meals, soups and fast food"
+"Chicken and rice, Latin-style",arroz con pollo|chicken and rice,174,12.0,20.0,5.1,300,1.74,"Meals, soups and fast food"
+Rice and black beans,rice and beans,151,4.6,24.4,3.9,250,1.51,"Meals, soups and fast food"
+Spanish rice,spanish rice|tomato rice|mexican rice,185,3.3,31.2,5.3,200,1.85,"Meals, soups and fast food"
+Chicken nuggets,nuggets|chicken nugget,307,15.9,14.9,20.4,120,3.07,"Meals, soups and fast food"
+Chicken tenders,chicken strips|chicken fingers|crispy chicken,302,18.9,19.3,16.6,130,3.02,"Meals, soups and fast food"
+Battered fried fish fillet,fried fish|battered fish|backfisch|fish and chips fish,219,13.5,16.9,10.8,180,2.19,"Meals, soups and fast food"
+Coleslaw,cole slaw|krautsalat,153,1.0,14.9,9.9,120,1.53,"Meals, soups and fast food"
+Onion rings,onion ring|zwiebelringe,411,3.9,43.6,25.2,100,4.11,"Meals, soups and fast food"
+Mozzarella sticks,fried mozzarella,325,14.8,25.1,18.3,100,3.25,"Meals, soups and fast food"
+Corn dog,corn dogs,250,8.6,27.0,12.0,80,2.5,"Meals, soups and fast food"
+"Beef and vegetables, Chinese",beef and broccoli|chinese beef,105,7.1,7.3,5.3,300,1.05,"Meals, soups and fast food"
+"Chicken and vegetables, Chinese",chicken stir fry|stir fry|chinese chicken,95,8.2,5.4,4.6,300,0.95,"Meals, soups and fast food"
+Chicken chow mein,chow mein|fried noodles|bratnudeln,85,6.8,8.3,2.8,300,0.85,"Meals, soups and fast food"
+"Egg roll, Chinese",egg roll|egg rolls|spring roll|spring rolls|fruhlingsrolle,250,8.3,27.3,11.9,90,2.5,"Meals, soups and fast food"
+General Tso's chicken,general tso chicken,295,12.9,24.0,16.4,300,2.95,"Meals, soups and fast food"
+Kung pao chicken,kung pao,129,9.8,6.9,7.0,300,1.29,"Meals, soups and fast food"
+Orange chicken,orange chicken,262,14.5,22.5,12.7,300,2.62,"Meals, soups and fast food"
+Sesame chicken,sesame chicken,293,14.3,26.9,14.3,300,2.93,"Meals, soups and fast food"
+"Shrimp and vegetables, Chinese",shrimp stir fry,78,5.9,4.5,4.1,300,0.78,"Meals, soups and fast food"
+Sweet and sour chicken,sweet and sour chicken,250,10.1,23.9,12.7,300,2.5,"Meals, soups and fast food"
+Sweet and sour pork,sweet and sour pork,270,8.9,23.3,15.7,300,2.7,"Meals, soups and fast food"
+Vegetable lo mein,lo mein,121,4.8,20.2,2.4,300,1.21,"Meals, soups and fast food"
+Egg drop soup,egg drop soup,27,1.2,4.3,0.6,300,0.27,"Meals, soups and fast food"
+Hot and sour soup,hot and sour soup|peking soup,39,2.6,4.4,1.2,300,0.39,"Meals, soups and fast food"
+Wonton soup,wonton soup,32,2.1,5.3,0.3,300,0.32,"Meals, soups and fast food"
+Chicken parmesan,chicken parm|chicken parmigiana,204,16.2,10.9,10.6,250,2.04,"Meals, soups and fast food"
+Lasagna with meat,lasagna|lasagne|lasagna bolognese,185,10.8,11.4,10.7,300,1.85,"Meals, soups and fast food"
+Vegetable lasagna,vegetable lasagne,139,6.9,14.2,6.0,300,1.39,"Meals, soups and fast food"
+Spaghetti bolognese,spaghetti with meat sauce|bolognese|pasta bolognese,121,5.8,16.4,3.6,350,1.21,"Meals, soups and fast food"
+Spaghetti with tomato sauce,pasta with tomato sauce|spaghetti pomodoro,104,3.9,17.8,1.9,300,1.04,"Meals, soups and fast food"
+Spaghetti and meatballs,spaghetti with meatballs,170,7.8,15.5,8.5,350,1.7,"Meals, soups and fast food"
+Cheese ravioli with marinara,ravioli|cheese ravioli,154,7.1,18.5,5.7,300,1.54,"Meals, soups and fast food"
+Macaroni and cheese,mac and cheese|mac n cheese|kasenudeln,151,5.4,18.8,6.1,250,1.51,"Meals, soups and fast food"
+Chicken pot pie,pot pie,204,5.1,19.2,11.9,220,2.04,"Meals, soups and fast food"
+Salisbury steak with gravy,salisbury steak|hacksteak,149,7.0,6.8,10.5,200,1.49,"Meals, soups and fast food"
+Chicken rice bowl,rice bowl|chicken bowl,126,5.7,22.5,1.6,300,1.26,"Meals, soups and fast food"
+Chili con carne with beans,chili con carne|chilli con carne,157,12.6,4.6,9.8,300,1.57,"Meals, soups and fast food"
+Pierogi,pierogies|dumplings|dumpling|potato dumpling|maultaschen,195,5.3,29.6,6.1,150,1.95,"Meals, soups and fast food"
+Beef broth,beef broth|beef stock|rinderbruhe,7,1.1,0.0,0.2,250,0.07,"Meals, soups and fast food"
+Chicken broth,chicken broth|broth|chicken stock|huhnerbruhe,6,0.6,0.4,0.2,250,0.06,"Meals, soups and fast food"
+Vegetable broth,vegetable broth|vegetable stock|gemusebruhe,5,0.2,0.9,0.1,250,0.05,"Meals, soups and fast food"
+Chicken noodle soup,chicken noodle soup|nudelsuppe,41,3.1,4.5,1.2,300,0.41,"Meals, soups and fast food"
+"Chicken soup, chunky",chicken soup|huhnersuppe,71,5.1,6.9,2.6,300,0.71,"Meals, soups and fast food"
+Chicken rice soup,chicken rice soup,53,5.1,5.4,1.3,300,0.53,"Meals, soups and fast food"
+New England clam chowder,clam chowder,79,2.6,8.3,3.9,300,0.79,"Meals, soups and fast food"
+Lentil soup with ham,lentil soup|linsensuppe|linseneintopf,56,3.7,8.2,1.1,300,0.56,"Meals, soups and fast food"
+Minestrone,minestrone soup,53,2.1,8.6,1.2,300,0.53,"Meals, soups and fast food"
+Split pea soup with ham,pea soup|erbsensuppe|split pea soup,77,4.6,11.2,1.7,300,0.77,"Meals, soups and fast food"
+Bean soup with ham,bean soup|bohnensuppe,95,5.2,11.2,3.5,300,0.95,"Meals, soups and fast food"
+Cream of mushroom soup,mushroom soup|pilzsuppe,39,0.7,3.3,2.6,300,0.39,"Meals, soups and fast food"
+Cream of chicken soup,cream of chicken soup,77,3.0,6.0,4.6,300,0.77,"Meals, soups and fast food"
+Cream of potato soup,potato soup|kartoffelsuppe,60,2.3,6.9,2.6,300,0.6,"Meals, soups and fast food"
+Cream of asparagus soup,asparagus soup|spargelsuppe,65,2.6,6.6,3.3,300,0.65,"Meals, soups and fast food"
+Tomato bisque,cream of tomato soup|tomato bisque,79,2.5,11.7,2.6,300,0.79,"Meals, soups and fast food"
+Tomato soup,tomatensuppe,32,0.7,7.5,0.2,300,0.32,"Meals, soups and fast food"
+"Instant ramen noodles, dry",dry ramen|dry instant noodles,440,10.2,60.3,17.6,80,4.4,"Meals, soups and fast food"
+Banana chips,bananenchips,519,2.3,58.4,33.6,30,5.19,Snacks
+Beef jerky,jerky,410,33.2,11.0,25.6,30,4.1,Snacks
+Pita chips,pita chips,457,11.8,68.3,15.2,30,4.57,Snacks
+Sweet potato chips,sweet potato crisps,532,2.9,56.8,32.4,30,5.32,Snacks
+Vegetable chips,veggie chips|vegetable crisps,473,5.3,60.4,23.3,30,4.73,Snacks
+Shrimp crackers,prawn crackers|krabbenchips,426,7.1,59.1,17.9,30,4.26,Snacks
+BBQ potato chips,barbecue chips|paprika chips,487,6.5,55.9,31.1,50,4.87,Snacks
+Sour cream and onion chips,sour cream and onion crisps|pringles,531,8.1,51.5,33.9,50,5.31,Snacks
+Tortilla chips,tortilla chips|nachos|tortilla crisps,497,6.6,67.4,22.3,50,4.97,Snacks
+Nacho cheese tortilla chips,doritos,519,7.4,60.8,27.4,50,5.19,Snacks
+Corn chips,fritos|corn chips,539,6.2,57.3,33.4,30,5.39,Snacks
+Cheese puffs,cheetos|cheese curls,567,5.5,54.5,36.5,30,5.67,Snacks
+Pork rinds,pork scratchings|chicharron,544,61.3,0.0,31.3,20,5.44,Snacks
+"Popcorn, air-popped",popcorn|plain popcorn,382,12.0,77.9,4.2,20,3.82,Snacks
+"Popcorn, buttered, microwave",microwave popcorn|butter popcorn,535,8.4,57.3,30.2,50,5.35,Snacks
+Caramel popcorn,caramel corn|sweet popcorn,381,2.0,90.1,1.4,40,3.81,Snacks
+Rice cakes,rice cake|reiswaffel|reiswaffeln,392,7.1,81.1,4.3,9,3.92,Snacks
+Rice crackers,rice cracker|reiscracker,416,10.0,82.6,5.0,30,4.16,Snacks
+Soft pretzel,soft pretzel|pretzel|brezel|laugenbrezel,338,8.2,69.4,3.1,85,3.38,Snacks
+"Pretzels, hard",pretzel sticks|salzstangen|salzbrezeln|pretzels,384,10.0,80.4,2.9,30,3.84,Snacks
+"Granola bar, chocolate chip",chocolate chip granola bar,438,7.3,72.1,16.3,30,4.38,Snacks
+"Granola bar, crunchy",granola bar|muesli bar|musliriegel|cereal bar,471,10.1,64.4,19.8,30,4.71,Snacks
+Cheese crackers,cheese crackers|cheez it,489,10.9,59.4,22.7,30,4.89,Snacks
+"Crispbread, rye",crispbread|knackebrot,366,7.9,82.2,1.3,10,3.66,Snacks
+Melba toast,melba toast|zwieback,390,12.1,76.6,3.2,10,3.9,Snacks
+Rusk,rusks,407,13.5,72.3,7.2,10,4.07,Snacks
+Saltine crackers,saltines|soda crackers,418,9.5,74.1,8.6,20,4.18,Snacks
+Butter crackers,ritz|crackers|cracker|tuc,510,6.6,61.3,26.4,20,5.1,Snacks
+Whole-wheat crackers,whole wheat crackers|triscuit,427,10.6,69.6,14.1,20,4.27,Snacks
+Whey protein powder,whey protein|protein powder|eiweisspulver,352,78.1,6.3,1.6,30,3.52,Snacks
+Papadum,papad|poppadom,371,25.6,59.9,3.3,15,3.71,Snacks
+"Dark chocolate, 45-59%",semi dark chocolate|zartbitterschokolade,546,4.9,61.2,31.3,30,5.46,Sweets and desserts
+"Dark chocolate, 70-85%",dark chocolate|dunkle schokolade,598,7.8,45.9,42.6,30,5.98,Sweets and desserts
+White chocolate,weisse schokolade,539,5.9,59.2,32.1,30,5.39,Sweets and desserts
+Milk chocolate with almonds,chocolate with almonds|chocolate with nuts,526,9.0,53.4,34.4,30,5.26,Sweets and desserts
+"Chocolate chips, semisweet",chocolate chips|schokodrops,480,4.2,63.9,30.0,20,4.8,Sweets and desserts
+Snickers,snickers bar,491,7.5,61.5,23.9,50,4.91,Sweets and desserts
+Twix,twix bar,502,4.9,64.8,24.9,50,5.02,Sweets and desserts
+Milky Way (US),milky way,456,4.0,71.2,17.2,52,4.56,Sweets and desserts
+Kit Kat,kitkat,518,6.5,64.6,26.0,42,5.18,Sweets and desserts
+"M&M's, milk chocolate",m and ms|m m s,492,4.3,71.2,21.1,45,4.92,Sweets and desserts
+"M&M's, peanut",peanut m and ms,515,9.6,60.5,26.1,45,5.15,Sweets and desserts
+Skittles,skittles candy,405,0.2,90.8,4.4,45,4.05,Sweets and desserts
+Reese's Peanut Butter Cups,peanut butter cups|reeses,515,10.2,55.4,30.5,42,5.15,Sweets and desserts
+Toblerone,toblerone chocolate,489,5.7,61.2,28.6,35,4.89,Sweets and desserts
+Caramels,caramel|caramel candy|karamellbonbon,382,4.6,77.0,8.1,25,3.82,Sweets and desserts
+Hard candy,candy|bonbon|bonbons|sweets,394,0.0,98.0,0.2,15,3.94,Sweets and desserts
+Jelly beans,jellybeans,375,0.0,93.6,0.1,30,3.75,Sweets and desserts
+Gumdrops,gummy bears|gummies|gummibarchen|haribo|fruit gums,396,0.0,98.9,0.0,30,3.96,Sweets and desserts
+Marshmallows,marshmallow,318,1.8,81.3,0.2,20,3.18,Sweets and desserts
+Chocolate fudge,fudge,410,2.4,76.7,10.4,25,4.1,Sweets and desserts
+Halva,halvah|helva,469,12.5,60.5,21.5,30,4.69,Sweets and desserts
+Nougat with almonds,nougat|turron,398,3.3,92.4,1.7,30,3.98,Sweets and desserts
+Pralines,praline|pralinen,485,3.3,59.6,25.9,30,4.85,Sweets and desserts
+Chocolate truffles,truffle|chocolate truffle,510,6.2,44.9,33.8,25,5.1,Sweets and desserts
+Toffee,toffees,560,1.1,64.7,32.8,20,5.6,Sweets and desserts
+Chocolate-covered peanuts,chocolate peanuts,519,13.1,49.7,33.5,40,5.19,Sweets and desserts
+Chocolate-covered raisins,chocolate raisins,390,4.1,68.4,14.8,40,3.9,Sweets and desserts
+Candied almonds,sugared almonds|gebrannte mandeln,465,10.0,68.3,17.9,40,4.65,Sweets and desserts
+Chewing gum,gum|kaugummi,360,0.0,96.7,0.3,3,3.6,Sweets and desserts
+"Chewing gum, sugar-free",sugar free gum,268,0.0,94.8,0.4,3,2.68,Sweets and desserts
+Cheesecake,cheese cake|kasekuchen,321,5.5,25.5,22.5,125,3.21,Sweets and desserts
+Chocolate cake with frosting,chocolate cake|schokoladenkuchen,389,3.5,52.8,20.1,100,3.89,Sweets and desserts
+Coffee cake with crumb topping,coffee cake|streuselkuchen,418,6.8,46.7,23.3,65,4.18,Sweets and desserts
+Fruit coffee cake,fruit cake slice|obstkuchen,311,5.2,51.5,10.2,80,3.11,Sweets and desserts
+Fruitcake,fruit cake|christstollen|stollen,324,2.9,61.6,9.1,60,3.24,Sweets and desserts
+Gingerbread cake,gingerbread|lebkuchen,356,3.9,49.2,16.4,70,3.56,Sweets and desserts
+Pound cake,pound cake|ruhrkuchen|marmorkuchen|marble cake,353,5.0,53.6,14.0,60,3.53,Sweets and desserts
+Yellow cake with chocolate frosting,birthday cake|torte,379,3.2,55.4,17.8,80,3.79,Sweets and desserts
+Yellow cake with vanilla frosting,vanilla cake|cupcake|cupcakes,391,3.0,56.2,17.9,80,3.91,Sweets and desserts
+Brownie,brownies,405,4.8,63.9,16.3,56,4.05,Sweets and desserts
+Butter cookies,butter cookie|butterkeks|keks,467,6.1,68.9,18.8,25,4.67,Sweets and desserts
+Chocolate chip cookies,chocolate chip cookie,481,5.4,66.8,22.6,30,4.81,Sweets and desserts
+Chocolate sandwich cookies,oreo|oreos,464,5.2,71.0,19.1,30,4.64,Sweets and desserts
+Marie biscuits,marie biscuit|tea biscuit,406,7.1,70.5,10.6,25,4.06,Sweets and desserts
+Coconut macaroons,macaroon|macaroons|kokosmakronen,460,3.0,61.2,22.6,25,4.6,Sweets and desserts
+Fig bars,fig bar|fig newton,348,3.7,70.9,7.3,30,3.48,Sweets and desserts
+Gingersnaps,ginger cookies|ginger biscuits,416,5.6,76.9,9.8,25,4.16,Sweets and desserts
+Graham crackers,graham cracker,430,6.7,77.7,10.6,28,4.3,Sweets and desserts
+Ladyfingers,lady fingers|loffelbiskuit,365,10.6,59.7,9.1,22,3.65,Sweets and desserts
+Chocolate marshmallow cookies,chocolate marshmallow|schokokuss,421,4.0,67.7,16.9,28,4.21,Sweets and desserts
+Oatmeal cookies,oatmeal cookie|haferkekse,450,6.2,68.7,18.1,30,4.5,Sweets and desserts
+Peanut butter cookies,peanut butter cookie,475,9.0,58.9,23.8,30,4.75,Sweets and desserts
+Shortbread cookies,shortbread,514,5.4,63.8,26.2,30,5.14,Sweets and desserts
+Cream-filled wafers,wafers|wafer|waffelschnitten|manner,502,3.8,70.6,23.2,30,5.02,Sweets and desserts
+Vanilla sandwich cookies,vanilla cream cookies|prinzenrolle,483,4.5,72.1,20.0,30,4.83,Sweets and desserts
+Eclair,eclairs|cream puff|windbeutel,334,4.4,37.4,18.5,100,3.34,Sweets and desserts
+Apple strudel,strudel|apfelstrudel,274,3.3,41.1,11.2,125,2.74,Sweets and desserts
+Apple pie,apple pie|apfelkuchen|pie,265,2.4,37.1,12.5,125,2.65,Sweets and desserts
+Blueberry pie,blueberry pie|heidelbeerkuchen,232,1.8,34.9,10.0,125,2.32,Sweets and desserts
+Cherry pie,cherry pie|kirschkuchen,260,2.0,39.8,11.0,125,2.6,Sweets and desserts
+Lemon meringue pie,lemon pie|lemon tart|zitronentarte,285,3.8,39.1,12.9,115,2.85,Sweets and desserts
+Pecan pie,pecan pie,407,4.5,59.6,16.7,115,4.07,Sweets and desserts
+Pumpkin pie,pumpkin pie,243,3.9,34.8,9.8,130,2.43,Sweets and desserts
+Egg custard pie,custard tart|custard pie|pastel de nata,210,5.5,20.8,11.6,105,2.1,Sweets and desserts
+Fried fruit pie,fried pie|apple turnover|apfeltasche,316,3.0,42.6,16.1,90,3.16,Sweets and desserts
+Apple crisp,apple crumble,161,1.8,30.8,3.4,150,1.61,Sweets and desserts
+Flan,creme caramel|caramel custard,145,4.5,22.8,4.0,150,1.45,Sweets and desserts
+Chocolate mousse,mousse|mousse au chocolat,225,4.1,16.1,16.0,120,2.25,Sweets and desserts
+Chocolate pudding,chocolate pudding|schokopudding,142,2.1,23.0,4.6,150,1.42,Sweets and desserts
+Vanilla pudding,pudding|vanilla pudding|vanillepudding,130,1.5,22.6,3.8,150,1.3,Sweets and desserts
+Rice pudding,milchreis|rice pudding,108,3.2,18.4,2.2,150,1.08,Sweets and desserts
+Jello,jello|gelatin dessert|gotterspeise|wackelpudding,60,1.2,14.2,0.0,135,0.6,Sweets and desserts
+Chocolate ice cream,chocolate ice cream|schokoeis,216,3.8,28.2,11.0,100,2.16,Sweets and desserts
+Strawberry ice cream,strawberry ice cream|erdbeereis,192,3.2,27.6,8.4,100,1.92,Sweets and desserts
+"Vanilla ice cream, light",light ice cream,180,4.8,29.5,4.8,100,1.8,Sweets and desserts
+Chocolate-covered ice cream bar,magnum|ice cream bar,331,4.1,24.5,24.1,80,3.31,Sweets and desserts
+Ice cream sandwich,ice cream sandwich,237,4.3,37.1,8.6,60,2.37,Sweets and desserts
+Ice cream sundae cone,cornetto|ice cream cone,254,3.0,28.9,14.0,100,2.54,Sweets and desserts
+"Soft-serve cone, vanilla",soft serve|soft serve ice cream,163,4.2,26.4,4.9,120,1.63,Sweets and desserts
+Hot fudge sundae,sundae|hot fudge sundae,180,3.6,30.2,5.5,160,1.8,Sweets and desserts
+"Ice cream cone, wafer, empty",wafer cone,417,8.1,79.0,6.9,5,4.17,Sweets and desserts
+Frozen yogurt,froyo,127,3.0,21.6,3.6,100,1.27,Sweets and desserts
+Orange sherbet,sherbet|sorbet,144,1.1,30.4,2.0,100,1.44,Sweets and desserts
+Ice pop,popsicle|wassereis|ice lolly,79,0.0,19.2,0.2,60,0.79,Sweets and desserts
+Vanilla frosting,frosting|icing,418,0.0,67.9,16.2,30,4.18,Sweets and desserts
+Light beer,light beer,29,0.2,1.6,0.0,330,0.29,Drinks
+Strong beer,high alcohol beer|bock beer|ipa,58,0.9,0.3,0.0,330,0.58,Drinks
+Non-alcoholic malt beverage,malt beer|malzbier,37,0.2,8.1,0.1,330,0.37,Drinks
+Daiquiri,daiquiri cocktail,186,0.1,6.9,0.1,120,1.86,Drinks
+Pina colada,pina colada,174,0.4,22.7,1.9,200,1.74,Drinks
+Whiskey sour,whiskey sour|cocktail,149,0.0,13.2,0.0,120,1.49,Drinks
+"Spirits, 80 proof (40% vol)",gin|tequila|schnapps|liquor|shot|spirits,231,0.0,0.0,0.0,40,2.31,Drinks
+Rum,rum,231,0.0,0.0,0.0,40,2.31,Drinks
+Vodka,vodka,231,0.0,0.0,0.0,40,2.31,Drinks
+Whiskey,whisky|whiskey|bourbon,250,0.0,0.1,0.0,40,2.5,Drinks
+Coffee liqueur,kahlua|coffee liqueur,308,0.1,32.2,0.3,40,3.08,Drinks
+Cream liqueur,baileys|irish cream,327,2.8,20.9,15.7,40,3.27,Drinks
+Sake,rice wine,134,0.5,5.0,0.0,100,1.34,Drinks
+"Dessert wine, sweet",dessert wine|port|port wine,160,0.2,13.7,0.0,75,1.6,Drinks
+"Dessert wine, dry",sherry,152,0.2,11.7,0.0,75,1.52,Drinks
+White wine,white wine|weisswein|sparkling wine|prosecco|sekt,82,0.1,2.6,0.0,150,0.82,Drinks
+Rose wine,rose|rose wine,83,0.4,3.8,0.0,150,0.83,Drinks
+Non-alcoholic wine,alcohol free wine,6,0.5,1.1,0.0,150,0.06,Drinks
+Lemon-lime soda,sprite|7up|lemon lime soda|limonade,41,0.1,10.4,0.0,330,0.41,Drinks
+Orange soda,fanta|orange soda,48,0.0,12.3,0.0,330,0.48,Drinks
+Dr Pepper-type soda,dr pepper,41,0.0,10.4,0.1,330,0.41,Drinks
+Root beer,root beer,41,0.0,10.6,0.0,330,0.41,Drinks
+Ginger ale,ginger ale,34,0.0,8.8,0.0,330,0.34,Drinks
+Tonic water,tonic,34,0.0,8.8,0.0,200,0.34,Drinks
+Citrus soda,mountain dew,49,0.0,12.8,0.0,330,0.49,Drinks
+Red Bull,red bull|energy drink,43,0.5,10.2,0.0,250,0.43,Drinks
+"Red Bull, sugar-free",sugar free red bull|sugar free energy drink,5,0.3,0.7,0.1,250,0.05,Drinks
+Gatorade,gatorade|sports drink,26,0.0,6.4,0.0,500,0.26,Drinks
+Powerade,powerade|isotonic drink,32,0.0,7.8,0.1,500,0.32,Drinks
+Espresso,espresso shot,9,0.1,1.7,0.2,30,0.09,Drinks
+"Iced coffee, mocha, bottled",iced mocha|mocha,60,1.5,11.4,1.0,250,0.6,Drinks
+"Iced coffee, milk-based, bottled",iced coffee|eiskaffee|frappuccino,71,2.0,12.6,1.4,250,0.71,Drinks
+"Iced tea, lemon, sweetened",iced tea|ice tea|eistee,45,0.0,10.8,0.2,330,0.45,Drinks
+"Green iced tea, sweetened",sweetened green tea,27,0.0,6.2,0.2,330,0.27,Drinks
+Chamomile tea,chamomile tea|kamillentee,1,0.0,0.2,0.0,250,0.01,Drinks
+Herbal tea,herbal tea|krautertee|fruit tea,1,0.0,0.2,0.0,250,0.01,Drinks
+Green tea,green tea|gruner tee,1,0.2,0.0,0.0,250,0.01,Drinks
+"Almond milk, vanilla, sweetened",sweetened almond milk|vanilla almond milk,38,0.4,6.6,1.0,250,0.38,Drinks
+"Almond milk, unsweetened",almond milk|mandelmilch,15,0.4,1.3,1.0,250,0.15,Drinks
+Rice milk,rice milk|reismilch,47,0.3,9.2,1.0,250,0.47,Drinks
+Soy milk,soy milk|soya milk|sojamilch,45,2.9,3.5,2.0,250,0.45,Drinks
+Coconut water,coconut water|kokoswasser,19,0.7,3.7,0.2,250,0.19,Drinks
+Cranberry juice cocktail,cranberry juice,52,0.0,12.3,0.3,250,0.52,Drinks
+Grape juice,grape juice|traubensaft,60,0.4,14.8,0.1,250,0.6,Drinks
+Grapefruit juice,grapefruit juice,39,0.5,9.2,0.1,250,0.39,Drinks
+Lemon juice,lemon juice|zitronensaft,22,0.4,6.9,0.2,15,0.22,Drinks
+Lime juice,lime juice|limettensaft,25,0.4,8.4,0.1,15,0.25,Drinks
+Carrot juice,carrot juice|karottensaft,40,1.0,9.3,0.2,250,0.4,Drinks
+Tart cherry juice,cherry juice|kirschsaft,59,0.3,13.7,0.5,250,0.59,Drinks
+Passion fruit juice,passion fruit juice|maracujasaft,51,0.4,13.6,0.1,250,0.51,Drinks
+Pineapple juice,pineapple juice|ananassaft,53,0.4,12.9,0.1,250,0.53,Drinks
+Pomegranate juice,pomegranate juice|granatapfelsaft,54,0.2,13.1,0.3,250,0.54,Drinks
+Prune juice,prune juice|pflaumensaft,71,0.6,17.5,0.0,200,0.71,Drinks
+Tomato juice,tomato juice|tomatensaft,17,0.9,3.5,0.3,250,0.17,Drinks
+Vegetable juice,v8|vegetable juice|gemusesaft,22,0.9,3.9,0.3,250,0.22,Drinks
+Mango nectar,mango juice|mango nectar,51,0.1,13.1,0.1,250,0.51,Drinks
+Pear nectar,pear juice|birnensaft,60,0.1,15.8,0.0,250,0.6,Drinks
+Peach nectar,peach juice,49,0.1,11.6,0.6,250,0.49,Drinks
+Lemonade,lemonade,40,0.1,10.4,0.0,250,0.4,Drinks
+Fruit punch,fruit punch,48,0.0,12.0,0.0,250,0.48,Drinks
+"Strawberry shake, fast food",strawberry milkshake|strawberry shake,113,3.4,18.9,2.8,300,1.13,Drinks
