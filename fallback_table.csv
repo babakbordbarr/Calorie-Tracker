@@ -1,0 +1,91 @@
+name,aliases,kcal_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,default_grams
+"White rice, cooked","rice|white rice|steamed rice",130,2.7,28.2,0.3,180
+"Brown rice, cooked","brown rice",123,2.7,25.6,1.0,180
+"Pasta, cooked","pasta|spaghetti|noodles|penne|fusilli",158,5.8,30.9,0.9,200
+"Bread, white","white bread|toast|sandwich bread",265,9.0,49.0,3.2,60
+"Bread, whole wheat","whole wheat bread|wholemeal bread|brown bread",247,13.0,41.0,3.4,60
+"Bread roll","roll|bun|bread roll|semmel",310,10.0,55.0,6.0,80
+"Baguette","baguette|french bread",274,9.0,55.0,1.5,80
+"Potato, boiled","potato|boiled potato|potatoes",87,1.9,20.1,0.1,200
+"French fries","fries|french fries|pommes|chips (hot)",312,3.4,41.4,14.7,150
+"Oats","oats|oatmeal|porridge|haferflocken",389,16.9,66.3,6.9,50
+"Egg, boiled","egg|boiled egg|eggs",155,12.6,1.1,10.6,55
+"Scrambled eggs","scrambled egg|scrambled eggs|omelette",149,10.0,1.6,11.0,120
+"Chicken breast, cooked","chicken|chicken breast|grilled chicken",165,31.0,0.0,3.6,150
+"Chicken thigh, cooked","chicken thigh|chicken leg",209,26.0,0.0,10.9,150
+"Ground beef, cooked","ground beef|minced beef|beef mince",254,25.9,0.0,17.0,120
+"Pork chop","pork|pork chop",231,26.0,0.0,14.0,150
+"Salmon, cooked","salmon|grilled salmon",208,20.4,0.0,13.4,150
+"Tuna, canned","tuna|canned tuna",116,25.5,0.0,0.8,100
+"Shrimp","shrimp|prawns",99,24.0,0.2,0.3,100
+"Tofu, firm","tofu|bean curd",144,17.3,2.8,8.7,150
+"Lentils, cooked","lentils|dal",116,9.0,20.1,0.4,200
+"Chickpeas, cooked","chickpeas|garbanzo beans",164,8.9,27.4,2.6,150
+"Black beans, cooked","black beans|beans",132,8.9,23.7,0.5,150
+"Milk, whole","milk|whole milk",61,3.2,4.8,3.3,250
+"Milk, skim","skim milk|low fat milk",34,3.4,5.0,0.1,250
+"Yogurt, plain","yogurt|plain yogurt|natural yogurt",61,3.5,4.7,3.3,150
+"Greek yogurt, plain","greek yogurt|skyr",59,10.0,3.6,0.4,150
+"Cheddar cheese","cheddar|cheese|gouda",403,24.9,1.3,33.1,30
+"Mozzarella","mozzarella",280,27.5,3.1,17.1,30
+"Butter","butter",717,0.9,0.1,81.1,10
+"Olive oil","olive oil|oil",884,0.0,0.0,100.0,10
+"Mayonnaise","mayo|mayonnaise",680,1.0,0.6,74.9,15
+"Apple","apple",52,0.3,13.8,0.2,150
+"Banana","banana",89,1.1,22.8,0.3,120
+"Orange","orange",47,0.9,11.8,0.1,150
+"Strawberries","strawberries|strawberry",32,0.7,7.7,0.3,100
+"Grapes","grapes",69,0.7,18.1,0.2,100
+"Blueberries","blueberries",57,0.7,14.5,0.3,100
+"Avocado","avocado",160,2.0,8.5,14.7,100
+"Tomato","tomato|tomatoes",18,0.9,3.9,0.2,100
+"Cucumber","cucumber",15,0.7,3.6,0.1,100
+"Lettuce","lettuce|salad|mixed salad",15,1.4,2.9,0.2,80
+"Carrot","carrot|carrots",41,0.9,9.6,0.2,80
+"Broccoli","broccoli",34,2.8,6.6,0.4,150
+"Spinach","spinach",23,2.9,3.6,0.4,100
+"Onion","onion",40,1.1,9.3,0.1,50
+"Bell pepper","bell pepper|paprika|pepper (vegetable)",31,1.0,6.0,0.3,100
+"Mushrooms","mushrooms|mushroom",22,3.1,3.3,0.3,100
+"Sweet corn, cooked","corn|sweetcorn|maize",96,3.4,21.0,1.5,100
+"Peas, cooked","peas|green peas",84,5.4,15.6,0.4,100
+"Sweet potato","sweet potato",86,1.6,20.1,0.1,200
+"Pizza, cheese","pizza|cheese pizza|margherita",266,11.0,33.0,10.0,250
+"Hamburger","hamburger|burger|cheeseburger",254,13.0,30.0,9.0,200
+"Ham and cheese sandwich","sandwich|ham sandwich|cheese sandwich",230,12.0,28.0,8.0,180
+"Croissant","croissant",406,8.2,45.8,21.0,70
+"Chocolate, milk","chocolate|milk chocolate",535,7.6,59.4,29.7,30
+"Cookie","cookie|biscuit|biscuits",480,5.0,64.0,22.0,30
+"Ice cream","ice cream",207,3.5,23.6,11.0,100
+"Sponge cake","cake|sponge cake",350,5.0,50.0,14.0,80
+"Potato chips","crisps|potato chips|chips",536,7.0,52.9,34.6,50
+"Peanuts","peanuts",567,25.8,16.1,49.2,30
+"Almonds","almonds",579,21.2,21.6,49.9,30
+"Walnuts","walnuts",654,15.2,13.7,65.2,30
+"Peanut butter","peanut butter",588,25.1,20.0,50.4,20
+"Honey","honey",304,0.3,82.4,0.0,20
+"Sugar","sugar",387,0.0,100.0,0.0,10
+"Jam","jam|marmalade",278,0.4,68.9,0.1,20
+"Coca-Cola","coke|coca cola|cola|soft drink",42,0.0,10.6,0.0,330
+"Coke Zero","coke zero|zero coke|diet coke|cola zero",0,0.0,0.0,0.0,330
+"Orange juice","orange juice|oj",45,0.7,10.4,0.2,250
+"Apple juice","apple juice",46,0.1,11.3,0.1,250
+"Beer","beer|lager",43,0.5,3.6,0.0,330
+"Red wine","wine|red wine",85,0.1,2.6,0.0,150
+"Coffee, black","coffee|black coffee|espresso",2,0.1,0.0,0.0,200
+"Latte","latte|cappuccino|coffee with milk",55,3.0,4.5,3.0,250
+"Tea","tea|black tea|green tea",1,0.0,0.2,0.0,200
+"Water","water|sparkling water",0,0.0,0.0,0.0,250
+"Sushi roll","sushi|maki|sushi roll",150,5.0,30.0,1.0,180
+"Ramen, cooked","ramen|instant noodles",138,5.0,25.0,2.0,300
+"Vegetable soup","soup|vegetable soup",40,1.0,7.0,1.0,300
+"Hummus","hummus",166,7.9,14.3,9.6,50
+"Falafel","falafel",333,13.3,31.8,17.8,100
+"Doner kebab","kebab|doner|döner|gyro",215,15.0,15.0,12.0,250
+"Chicken curry","curry|chicken curry",150,10.0,8.0,9.0,300
+"Fried rice","fried rice",163,5.0,24.0,5.0,250
+"Pancake","pancake|pancakes",227,6.4,28.3,8.9,100
+"Cornflakes","cornflakes|cereal",357,7.5,84.1,0.4,40
+"Granola","granola|muesli",471,10.0,64.0,20.0,50
+"Protein bar","protein bar",350,30.0,40.0,8.0,60
+"Sausage","sausage|bratwurst",301,12.0,2.0,27.0,80
