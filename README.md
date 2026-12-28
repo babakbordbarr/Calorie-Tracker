@@ -152,8 +152,9 @@ Food nutrition data from TempoLife (tempolife.app), CC-BY-4.0.
 Every save writes a row to the `events` table: `event_type`, `input_type`,
 `duration_s`, `corrections`, `detail`. The baseline page measures time from
 first opening the page to pressing **Save meal**, and counts corrections as
-cart edits/removals. The AI chat measures from the first message about a meal to
-**Save meal**, and counts edits, removals and corrections by message. M5 will add a dashboard and the batch script.
+cart edits/removals. The AI chat saves a meal right away: `duration_s` is
+the time from sending the message to the saved meal. Later corrections are `edit`
+events and an undone meal is a `delete` event. M5 will add a dashboard and the batch script.
 
 ---
 
