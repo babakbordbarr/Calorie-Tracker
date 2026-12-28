@@ -15,14 +15,15 @@ from config import DB_PATH
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meals (
-    id          INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_name   TEXT NOT NULL,
-    eaten_on    TEXT NOT NULL,          -- YYYY-MM-DD
-    eaten_at    TEXT NOT NULL,          -- ISO timestamp
-    meal_name   TEXT NOT NULL,
-    input_type  TEXT NOT NULL,          -- photo | text | photo+text | manual
-    notes       TEXT DEFAULT '',
-    created_at  TEXT NOT NULL
+    id           INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_name    TEXT NOT NULL,
+    eaten_on     TEXT NOT NULL,          -- YYYY-MM-DD
+    eaten_at     TEXT NOT NULL,          -- ISO timestamp
+    meal_name    TEXT NOT NULL,
+    input_type   TEXT NOT NULL,          -- photo | text | photo+text | manual
+    notes        TEXT DEFAULT '',
+    client_token TEXT,                   -- idempotency key: one save per turn
+    created_at   TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS meal_items (
@@ -73,10 +74,40 @@ def _now() -> str:
 def init_db() -> None:
     with closing(_connect()) as conn:
         conn.executescript(SCHEMA)
+        # Migration for databases created before client_token existed.
+        columns = {row["name"] for row in conn.execute("PRAGMA table_info(meals)")}
+        if "client_token" not in columns:
+            conn.execute("ALTER TABLE meals ADD COLUMN client_token TEXT")
+        conn.execute(
+            "CREATE UNIQUE INDEX IF NOT EXISTS idx_meals_token "
+            "ON meals(client_token) WHERE client_token IS NOT NULL"
+        )
         conn.commit()
 
 
 # --- meals -----------------------------------------------------------------
+def _insert_items(conn: sqlite3.Connection, meal_id: int, items: list[dict[str, Any]]) -> None:
+    conn.executemany(
+        """INSERT INTO meal_items
+           (meal_id, name, grams, kcal, protein, carbs, fat, confidence, source)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+        [
+            (
+                meal_id,
+                it["name"],
+                float(it["grams"]),
+                float(it["kcal"]),
+                float(it["protein"]),
+                float(it["carbs"]),
+                float(it["fat"]),
+                it.get("confidence", ""),
+                it.get("source", ""),
+            )
+            for it in items
+        ],
+    )
+
+
 def add_meal(
     user_name: str,
     meal_name: str,
@@ -84,38 +115,53 @@ def add_meal(
     items: list[dict[str, Any]],
     eaten_on: str | None = None,
     notes: str = "",
+    client_token: str | None = None,
 ) -> int:
-    """Insert a meal with its items. Returns the new meal id."""
+    """Insert a meal with its items. Returns the new (or existing) meal id.
+
+    If `client_token` was already used, the existing meal id is returned and
+    nothing is inserted — this is what stops a rerun from saving twice.
+    """
     day = eaten_on or date.today().isoformat()
     with closing(_connect()) as conn:
-        cur = conn.execute(
-            """INSERT INTO meals
-               (user_name, eaten_on, eaten_at, meal_name, input_type, notes, created_at)
-               VALUES (?, ?, ?, ?, ?, ?, ?)""",
-            (user_name, day, _now(), meal_name, input_type, notes, _now()),
-        )
+        if client_token:
+            existing = conn.execute(
+                "SELECT id FROM meals WHERE client_token = ?", (client_token,)
+            ).fetchone()
+            if existing:
+                return int(existing["id"])
+
+        try:
+            cur = conn.execute(
+                """INSERT INTO meals
+                   (user_name, eaten_on, eaten_at, meal_name, input_type, notes,
+                    client_token, created_at)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
+                (user_name, day, _now(), meal_name, input_type, notes, client_token, _now()),
+            )
+        except sqlite3.IntegrityError:
+            row = conn.execute(
+                "SELECT id FROM meals WHERE client_token = ?", (client_token,)
+            ).fetchone()
+            return int(row["id"]) if row else -1
+
         meal_id = int(cur.lastrowid)
-        conn.executemany(
-            """INSERT INTO meal_items
-               (meal_id, name, grams, kcal, protein, carbs, fat, confidence, source)
-               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
-            [
-                (
-                    meal_id,
-                    it["name"],
-                    float(it["grams"]),
-                    float(it["kcal"]),
-                    float(it["protein"]),
-                    float(it["carbs"]),
-                    float(it["fat"]),
-                    it.get("confidence", ""),
-                    it.get("source", ""),
-                )
-                for it in items
-            ],
-        )
+        _insert_items(conn, meal_id, items)
         conn.commit()
     return meal_id
+
+
+def get_meal(meal_id: int) -> dict[str, Any] | None:
+    with closing(_connect()) as conn:
+        meal = conn.execute("SELECT * FROM meals WHERE id = ?", (meal_id,)).fetchone()
+        if not meal:
+            return None
+        items = conn.execute(
+            "SELECT * FROM meal_items WHERE meal_id = ? ORDER BY id", (meal_id,)
+        ).fetchall()
+    entry = dict(meal)
+    entry["items"] = [dict(i) for i in items]
+    return entry
 
 
 def list_meals(user_name: str, day: str | None = None) -> list[dict[str, Any]]:
@@ -151,6 +197,14 @@ def day_totals(user_name: str, day: str | None = None) -> dict[str, float]:
             (user_name, day),
         ).fetchone()
     return dict(row)
+
+
+def replace_items(meal_id: int, items: list[dict[str, Any]]) -> None:
+    """Swap the foods of a saved meal, for a correction made in the chat."""
+    with closing(_connect()) as conn:
+        conn.execute("DELETE FROM meal_items WHERE meal_id = ?", (meal_id,))
+        _insert_items(conn, meal_id, items)
+        conn.commit()
 
 
 def delete_meal(meal_id: int) -> None:

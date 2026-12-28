@@ -29,9 +29,6 @@ if not meals:
 
 for meal in meals:
     kcal = sum(item["kcal"] for item in meal["items"])
-    with st.expander(f"**{meal['meal_name']}** · {kcal:,.0f} kcal · {meal['eaten_at'][11:16]}"):
-        ui.food_table(meal["items"])
-        if st.button("Delete this meal", key=f"del_{meal['id']}", icon=":material/delete:"):
-            db.delete_meal(meal["id"])
-            db.log_event(user, "delete", meal["input_type"], detail=meal["meal_name"])
-            st.rerun()
+    label = f"**{meal['meal_name']}** · {kcal:,.0f} kcal · {meal['eaten_at'][11:16]}"
+    with st.expander(label, key=f"meal_details_{meal['id']}"):
+        ui.meal_editor(meal, "Delete this meal", ":material/delete:")

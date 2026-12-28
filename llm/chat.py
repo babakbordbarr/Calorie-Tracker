@@ -18,21 +18,29 @@ from PIL import Image, ImageOps
 import config
 from nutrition import lookup
 
-INTENTS = {"log", "info", "chat"}
+ACTIONS = {"log", "update", "ask", "answer"}
 HISTORY_TURNS = 12
 MAX_ITEMS = 20
 
-SYSTEM_PROMPT = """You are CalorAI, the friendly assistant inside a calorie tracker app.
-Answer in the language of the user's latest message, in one to three short sentences.
+SYSTEM_PROMPT = """You are the assistant inside a calorie tracker app. You read the user's message (text, a food photo, or both).
+Answer in the language of the user's latest message, in one to three short, friendly sentences.
 
 Reply with ONE JSON object and nothing else:
-{"intent": "log" | "info" | "chat", "reply": "text for the user", "meal_name": "short name", "items": [{"food": "name", "grams": 120}]}
+{"action": "log" | "update" | "ask" | "answer", "reply": "text for the user", "meal_name": "Breakfast", "items": [{"food": "name", "grams": 120}]}
 
-intent:
-- "log": the user ate or drank something, sent a photo of food, or is changing the open meal.
-  List the COMPLETE meal in items, including the unchanged foods of the open meal.
-- "info": the user asks about the calories or nutrients of a food. List that food in items.
-- "chat": anything else, such as advice, a summary of the day or a question back to the user. items is [].
+action:
+- "log": the user says they ate or drank something, or sends a food photo without a question. The app
+  saves the meal right away. List every food and drink in items.
+- "update": the user corrects or adds to the LAST SAVED MEAL ("it was a large one", "and a glass of milk").
+  List the COMPLETE corrected meal in items, including the foods that stay the same.
+- "ask": you can't tell what the food is or roughly how much. Ask ONE short question in the reply, with
+  two or three options. Nothing is saved. items is [].
+- "answer": the user asks a question or talks about something else. Nothing is saved. If it is about the
+  calories or nutrients of a food, list that food in items, otherwise items is [].
+
+Never log a question. "How many calories are in a banana?" is "answer", not "log".
+You answer everything about calorie tracking: calories, protein, carbs, fat, portion sizes, the user's goal
+and what fits into the rest of the day. For other topics, politely say what you can help with.
 
 Foods:
 - "food" must be copied exactly from the FOOD LIST, whatever language the user writes in.
@@ -40,17 +48,19 @@ Foods:
   or write a simple English name yourself. Never swap in a different food.
 - "grams" is the amount in grams (for drinks, millilitres). Estimate a normal portion if the user
   gave none, and say in the reply which portion you assumed.
-- Never add foods the user did not mention or that are not visible in the photo.
-- If the message is too vague to guess, use "chat" and ask ONE short question with two or three options.
+- In a photo, estimate grams from the plate (about 26 cm), cutlery, hands, cups and packaging.
+- Never add foods the user did not mention or that are not visible in the photo. If a sauce, dressing or
+  oil is visible, list it as its own item.
 
 Numbers:
 - Never state calories, protein, carbs or fat of a food in the reply. The app looks them up in its
   database and shows them below your reply.
 - For questions about the day, use only the numbers under TODAY.
-- The meal is not saved until the user presses "Save meal". Never say that it is saved.
+- Never say that a meal is saved, changed or deleted. The app confirms that itself. To delete a meal,
+  the user presses "Undo" under it.
 
-You are not a doctor or dietitian. Do not judge what people eat. For very low calorie goals, signs of an
-eating disorder or a medical condition, kindly suggest talking to a professional.
+You are not a doctor or dietitian. Do not judge what people eat. For very low calorie goals (below about
+1200 kcal a day), signs of an eating disorder or a medical condition, kindly suggest talking to a professional.
 """
 
 
@@ -102,16 +112,20 @@ def image_to_data_url(data: bytes, max_side: int = 1024) -> str:
     return "data:image/jpeg;base64," + base64.b64encode(out.getvalue()).decode()
 
 
-def _context(totals: dict[str, float], goal: int, draft: dict[str, Any] | None) -> str:
+def _context(meals: list[dict[str, Any]], goal: int, last_meal: dict[str, Any] | None) -> str:
+    items = [item for meal in meals for item in meal["items"]]
+    total = {key: sum(item[key] for item in items) for key in ("kcal", "protein", "carbs", "fat")}
     lines = [
-        "TODAY (saved meals only)",
-        f"eaten {totals['kcal']:.0f} kcal of a {goal} kcal goal, {goal - totals['kcal']:.0f} kcal left; "
-        f"protein {totals['protein']:.0f} g, carbs {totals['carbs']:.0f} g, fat {totals['fat']:.0f} g",
-        "",
-        "OPEN MEAL (not saved yet)",
+        "TODAY",
+        f"eaten {total['kcal']:.0f} kcal of a {goal} kcal goal, {goal - total['kcal']:.0f} kcal left; "
+        f"protein {total['protein']:.0f} g, carbs {total['carbs']:.0f} g, fat {total['fat']:.0f} g",
     ]
-    if draft:
-        lines += [f"- {i['name']}: {i['grams']:.0f} g" for i in draft["items"]]
+    for meal in meals:
+        foods = ", ".join(f"{i['name']} {i['grams']:.0f} g ({i['kcal']:.0f} kcal)" for i in meal["items"])
+        lines.append(f"- {meal['meal_name']}: {foods}")
+    lines += ["", "LAST SAVED MEAL"]
+    if last_meal:
+        lines += [f"- {i['name']}: {i['grams']:.0f} g" for i in last_meal["items"]]
     else:
         lines.append("none")
     return "\n".join(lines)
@@ -149,13 +163,13 @@ def parse_answer(raw: str) -> dict[str, Any]:
             candidate, _ = decoder.raw_decode(text[start:])
         except ValueError:
             continue
-        if isinstance(candidate, dict) and ("reply" in candidate or "intent" in candidate):
+        if isinstance(candidate, dict) and ("reply" in candidate or "action" in candidate):
             data = candidate
             break
     if data is None:
         if not text or "{" in text:
             raise ChatError("I got an answer I couldn't read. Please send your message again.")
-        return {"intent": "chat", "reply": text, "meal_name": "", "items": []}
+        return {"action": "answer", "reply": text, "meal_name": "", "items": []}
 
     raw_items = data.get("items")
     items = []
@@ -170,11 +184,11 @@ def parse_answer(raw: str) -> dict[str, Any]:
         if name and 0 < grams < float("inf"):
             items.append({"food": name[:100], "grams": min(max(grams, 1.0), 2000.0)})
 
-    intent = data.get("intent") if data.get("intent") in INTENTS else "chat"
-    if not items:
-        intent = "chat"
+    action = data.get("action") if data.get("action") in ACTIONS else "answer"
+    if not items and action in {"log", "update"}:
+        action = "answer"
     return {
-        "intent": intent,
+        "action": action,
         "reply": str(data.get("reply") or "").strip(),
         "meal_name": str(data.get("meal_name") or "").strip()[:60],
         "items": items[:MAX_ITEMS],
@@ -184,12 +198,12 @@ def parse_answer(raw: str) -> dict[str, Any]:
 def ask(
     history: list[dict[str, str]],
     text: str,
-    totals: dict[str, float],
+    meals: list[dict[str, Any]],
     goal: int,
-    draft: dict[str, Any] | None = None,
+    last_meal: dict[str, Any] | None = None,
     image: bytes | None = None,
 ) -> dict[str, Any]:
-    """Send one message and return {intent, reply, meal_name, items}."""
+    """Send one message and return {action, reply, meal_name, items}."""
     image_url = image_to_data_url(image) if image else None
     client = openai.OpenAI(
         base_url=config.chatai_base_url(),
@@ -201,7 +215,7 @@ def ask(
     try:
         response = client.chat.completions.create(
             model=model,
-            messages=_build_messages(history, text, image_url, _context(totals, goal, draft)),
+            messages=_build_messages(history, text, image_url, _context(meals, goal, last_meal)),
             temperature=0.2,
             max_tokens=4000,
         )

@@ -1,6 +1,7 @@
-"""AI chat — describe or photograph a meal, check the portions, save it.
+"""AI chat — describe or photograph a meal, and the app saves it right away.
 
 The model names the foods and grams. The calories come from the food database.
+Under each saved meal, the grams can be corrected or the meal undone.
 """
 
 import json
@@ -13,7 +14,6 @@ import config
 import db
 import ui
 from llm import chat
-from nutrition import lookup
 
 user = st.session_state["user_name"]
 goal = db.get_goal(user) or config.DEFAULT_GOAL_KCAL
@@ -29,7 +29,6 @@ if st.session_state.get("chat_user") != user:
     st.session_state.chat_user = user
     st.session_state.chat_messages = []  # shown on screen
     st.session_state.chat_history = []  # sent to the model
-    st.session_state.chat_draft = None  # the meal that is not saved yet
 messages: list[dict] = st.session_state.chat_messages
 
 
@@ -37,7 +36,16 @@ def add_message(role: str, text: str, **extra) -> None:
     messages.append({"role": role, "text": text, **extra})
 
 
-def show_message(message: dict) -> None:
+def last_saved() -> dict | None:
+    """The newest meal from this chat that still exists."""
+    for message in reversed(messages):
+        meal = db.get_meal(message["meal_id"]) if message.get("meal_id") else None
+        if meal:
+            return meal
+    return None
+
+
+def show_message(message: dict, newest_meal_id: int | None = None) -> None:
     avatar = ":material/person:" if message["role"] == "user" else ":material/nutrition:"
     with st.chat_message(message["role"], avatar=avatar):
         if message.get("image"):
@@ -46,14 +54,36 @@ def show_message(message: dict) -> None:
             st.markdown(message["text"])
         if message.get("items"):
             ui.food_table(message["items"])
+        if message.get("meal_id"):
+            show_meal(message["meal_id"], newest_meal_id)
+
+
+def show_meal(meal_id: int, newest_meal_id: int | None) -> None:
+    meal = db.get_meal(meal_id)
+    if meal is None:
+        st.caption("Undone. This meal is no longer counted.")
+        return
+    total = sum(item["kcal"] for item in meal["items"])
+    with st.container(border=True):
+        st.markdown(f"**Saved: {meal['meal_name']} · {total:,.0f} kcal**")
+        if meal["input_type"].startswith("photo"):
+            st.caption("Grams from a photo are an estimate. Correct them here if needed.")
+        ui.meal_editor(meal, "Undo", ":material/undo:")
+        if meal_id == newest_meal_id:
+            left = goal - db.day_totals(user)["kcal"]
+            st.caption(
+                f"{left:,.0f} kcal left today" if left >= 0 else f"{-left:,.0f} kcal over your goal today"
+            )
 
 
 def send(text: str, image: bytes | None) -> None:
-    """Ask the model and put its answer, with looked-up calories, into the chat."""
-    draft = st.session_state.chat_draft
+    """Ask the model, look up the calories and save the meal if there is one."""
+    turn_id = uuid.uuid4().hex
+    started = time.time()
+    last_meal = last_saved()
     try:
         answer = chat.ask(
-            st.session_state.chat_history, text, db.day_totals(user), goal, draft=draft, image=image
+            st.session_state.chat_history, text, db.list_meals(user), goal, last_meal=last_meal, image=image
         )
     except chat.ChatError as exc:
         add_message("assistant", str(exc))
@@ -68,81 +98,25 @@ def send(text: str, image: bytes | None) -> None:
     if missing:
         reply += f"\n\nI have no calorie data for: {', '.join(missing)}. It isn't counted."
 
-    if answer["intent"] == "log" and found:
+    if answer["action"] not in {"log", "update"} or not found:
+        add_message("assistant", reply or "Here is what I found.", items=found)
+        return
+
+    if answer["action"] == "update" and last_meal:
+        meal_id = last_meal["id"]
+        db.replace_items(meal_id, found)
+        db.log_event(user, "edit", last_meal["input_type"], corrections=1, detail="by message")
+        for message in messages:  # the corrected meal moves down to the new answer
+            if message.get("meal_id") == meal_id:
+                message["meal_id"] = None
+    else:
         kind = "photo+text" if image and text else "photo" if image else "text"
-        st.session_state.chat_draft = {
-            "id": uuid.uuid4().hex[:8],
-            "meal_name": answer["meal_name"] or "Meal",
-            "items": [{**item, "id": uuid.uuid4().hex[:8]} for item in found],
-            "input_type": draft["input_type"] if draft else kind,
-            "started": draft["started"] if draft else st.session_state.chat_asked_at,
-            "corrections": draft["corrections"] + 1 if draft else 0,
-        }
-        found = []
-    add_message("assistant", reply or "Here is what I found.", items=found)
-
-
-def show_draft(draft: dict) -> None:
-    """The open meal: change portions, remove foods, then save or discard."""
-    with st.container(border=True, key="draft"):
-        draft["meal_name"] = st.text_input(
-            "Meal name", value=draft["meal_name"], key=f"name_{draft['id']}", max_chars=60
+        # The token makes sure that one message can't save its meal twice.
+        meal_id = db.add_meal(user, answer["meal_name"] or "Meal", kind, found, client_token=turn_id)
+        db.log_event(
+            user, "log_meal", kind, duration_s=round(time.time() - started, 1), detail=f"{len(found)} item(s)"
         )
-        for item in list(draft["items"]):
-            food, controls = st.columns([3, 2.6], vertical_alignment="center")
-            row = controls.container(horizontal=True, vertical_alignment="center")
-            grams = row.number_input(
-                f"Grams of {item['name']}",
-                min_value=1.0,
-                max_value=2000.0,
-                value=float(item["grams"]),
-                step=10.0,
-                format="%.0f",
-                key=f"grams_{item['id']}",
-                label_visibility="collapsed",
-            )
-            if abs(grams - item["grams"]) > 0.01:
-                item["grams"] = float(grams)
-                item.update(lookup.scale(item["per100"], grams))
-                draft["corrections"] += 1
-            with food:
-                ui.food_table([item])
-            if row.button("", icon=":material/close:", key=f"rm_{item['id']}", help=f"Remove {item['name']}"):
-                draft["items"].remove(item)
-                draft["corrections"] += 1
-                if not draft["items"]:
-                    st.session_state.chat_draft = None
-                st.rerun()
-
-        total = sum(i["kcal"] for i in draft["items"])
-        with st.container(horizontal=True, vertical_alignment="center"):
-            if st.button(f"Save meal · {total:,.0f} kcal", type="primary", key="save_draft"):
-                save_draft(draft, total)
-                st.rerun()
-            if st.button("Discard", key="discard_draft"):
-                st.session_state.chat_draft = None
-                st.rerun()
-
-
-def save_draft(draft: dict, total: float) -> None:
-    meal_name = draft["meal_name"].strip() or "Meal"
-    db.add_meal(user, meal_name, draft["input_type"], draft["items"])
-    db.log_event(
-        user,
-        "log_meal",
-        draft["input_type"],
-        duration_s=round(time.time() - draft["started"], 1),
-        corrections=draft["corrections"],
-        detail=f"{len(draft['items'])} item(s)",
-    )
-    st.session_state.chat_draft = None
-    left = goal - db.day_totals(user)["kcal"]
-    rest = (
-        f"You have {left:,.0f} kcal left today."
-        if left >= 0
-        else f"You are {-left:,.0f} kcal over your goal today."
-    )
-    add_message("assistant", f"Saved, {total:,.0f} kcal. {rest}")
+    add_message("assistant", reply, meal_id=meal_id)
 
 
 # --- page --------------------------------------------------------------------
@@ -161,8 +135,8 @@ if not chat.is_connected():
     st.stop()
 
 st.caption(
-    "Write it in your own words or add a photo. The AI recognises the food, and the calories come "
-    "from the food database. Messages and photos are sent to ChatAI."
+    "Write it in your own words or add a photo. The meal is saved right away, with calories from the "
+    "food database. Messages and photos are sent to ChatAI."
 )
 
 prompt = st.chat_input(
@@ -174,20 +148,17 @@ prompt = st.chat_input(
 text = (prompt.text or "").strip() if prompt else ""
 image = prompt.files[0].getvalue() if prompt and prompt.files else None
 
+newest_meal = last_saved()
 for message in messages:
-    show_message(message)
+    show_message(message, newest_meal["id"] if newest_meal else None)
 
 if not messages and not prompt:
     chosen = st.pills("Try one of these", EXAMPLES, key="chat_example")
     text = chosen or ""
 
 if text or image:
-    st.session_state.chat_asked_at = time.time()
     add_message("user", text, image=image)
     show_message(messages[-1])
     with st.spinner("Thinking…"):
         send(text, image)
     st.rerun()
-
-if st.session_state.chat_draft:
-    show_draft(st.session_state.chat_draft)
