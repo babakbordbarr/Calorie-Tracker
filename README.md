@@ -2,7 +2,11 @@
 
 A small Streamlit app for logging meals by **photo** or **text**, looking up
 calories/macros in a food database, and tracking a daily total against a goal.
-Built for a university AI-literacy course (5–7 test users, laptop only).
+Built for a university AI-literacy course (5–7 test users).
+
+| Today | AI chat |
+|---|---|
+| ![Calories left today](docs/today.png) | ![Logging a meal in the chat](docs/chat.png) |
 
 **Design rule:** the LLM only extracts *food names + grams*. All calorie and
 macro numbers come from a food database (`nutrition/`), never from the model.
@@ -15,8 +19,8 @@ macro numbers come from a food database (`nutrition/`), never from the model.
 |---|---|---|
 | M0 | Skeleton, config, model check | ✅ done |
 | M1 | SQLite + baseline (no-AI) logger | ✅ done |
-| M2 | Text logging via LLM | ⬜ next |
-| M3 | Photo logging via vision model | ⬜ |
+| M2 | Text logging via LLM (AI chat) | ✅ built, not yet tested with a real key |
+| M3 | Photo logging via vision model (AI chat) | ✅ built, not yet tested with a real key |
 | M4 | Corrections, summary page, goal | ⬜ |
 | M5 | Evaluation instrumentation + batch script | ⬜ |
 | M6 | Polish, README, seed data | ⬜ |
@@ -38,20 +42,18 @@ Create your secrets file:
 cp .env.example .env
 ```
 
-Then edit `.env`:
+Then put your ChatAI key after `CHATAI_API_KEY=` in `.env`. The base URL and the
+model (DeepSeek V4.1 Flash 1017) are filled in already.
 
-```
-CHATAI_BASE_URL=https://<your-chatai-host>/v1
-CHATAI_API_KEY=sk-...
-TEXT_MODEL=<paste id from check_models.py>
-VISION_MODEL=<paste id from check_models.py>
-DEFAULT_GOAL_KCAL=2000
+**Online (Streamlit Community Cloud)** there is no `.env`. Open the app's
+*Settings → Secrets* and add one line:
+
+```toml
+CHATAI_API_KEY = "your-key"
 ```
 
-**Where to get the key / base URL:** log in to the ChatAI web interface and look
-for *API Keys* / *Developer* / *API Docs* in your profile menu. The base URL
-usually ends in `/v1`. If you can't find it, ask your course instructor or the
-platform admin — university projects normally get keys that way.
+The AI chat works as soon as the key is saved. Without a key, the rest of the app
+still works. Everyone who opens the app uses this one key and its request limit.
 
 `.env` is git-ignored. Never commit it.
 
@@ -90,12 +92,12 @@ Open http://localhost:8501.
 **Test checklist**
 
 1. Sidebar: type a name (e.g. "Alex"), set a goal, click **Save goal**.
-2. Sidebar → **Baseline logger**.
+2. Sidebar → **Add by hand** (the no-AI baseline).
 3. Pick "Chicken breast, cooked", grams 150 → **Add to meal**.
 4. Change the grams in the cart to 200 → the kcal updates (this counts as 1 correction).
 5. Add "White rice, cooked" 180 g.
 6. **Save meal** → you should see a success line with time and correction count.
-7. Go back to **Home** → today's totals and the meal appear; **Delete this meal** works.
+7. Go back to **Today** → today's totals and the meal appear; **Delete this meal** works.
 
 Data lives in `data/app.db` (SQLite). Delete that file to start fresh.
 
@@ -105,17 +107,20 @@ Data lives in `data/app.db` (SQLite). Delete that file to start fresh.
 
 ```
 calorie-tracker/
-├── app.py                  # home page (summary + delete)
-├── config.py               # .env loading, paths, model names
+├── app.py                  # start file: page menu, name and goal
+├── ui.py                   # shared look: calorie ring, food table
+├── config.py               # settings from Secrets or .env
 ├── check_models.py         # M0: list/test models
 ├── db.py                   # SQLite: meals, items, goals, events
+├── .streamlit/config.toml  # colours
+├── llm/chat.py             # M2/M3: prompt, request, reading the answer
 ├── nutrition/
-│   ├── lookup.py           # name+grams -> kcal/macros (fallback + OFF)
-│   └── fallback_table.csv  # ~90 curated generic foods (USDA values)
-├── pages/
+│   ├── lookup.py           # name+grams -> kcal/macros (food table + OFF)
+│   └── fallback_table.csv  # 1,000 foods
+├── views/
+│   ├── 1_Home.py           # today: calories left, meals
+│   ├── 2_Chat.py           # M2/M3: AI chat with text and photos
 │   └── 3_Baseline.py       # M1: no-AI form
-├── llm/                    # M2/M3: prompts + parsers (empty for now)
-├── eval/                   # M5: batch runner + test inputs
 └── data/app.db             # created on first run
 ```
 
@@ -134,6 +139,12 @@ Calories are rounded to the nearest 5 kcal, macros to 0.1 g. The `source` field
 on each item records where the number came from (`fallback`, `openfoodfacts`,
 `manual`).
 
+In the AI chat, the model gets the list of food names and answers with names and
+grams. Only exact matches with the table count there. Foods that are found nowhere
+are named in the chat and not counted.
+
+Food nutrition data from TempoLife (tempolife.app), CC-BY-4.0.
+
 ---
 
 ## 6. Evaluation data
@@ -141,7 +152,8 @@ on each item records where the number came from (`fallback`, `openfoodfacts`,
 Every save writes a row to the `events` table: `event_type`, `input_type`,
 `duration_s`, `corrections`, `detail`. The baseline page measures time from
 first opening the page to pressing **Save meal**, and counts corrections as
-cart edits/removals. M5 will add a dashboard and the batch script.
+cart edits/removals. The AI chat measures from the first message about a meal to
+**Save meal**, and counts edits, removals and corrections by message. M5 will add a dashboard and the batch script.
 
 ---
 

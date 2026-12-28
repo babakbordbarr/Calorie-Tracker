@@ -1,0 +1,17 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# app data
+*.db
+*.db-journal
+data/
+
+# os
+.DS_Store

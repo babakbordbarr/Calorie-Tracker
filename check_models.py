@@ -24,13 +24,13 @@ TEST_IMAGE = (
 
 
 def get_client() -> OpenAI:
-    if not config.CHATAI_BASE_URL or not config.CHATAI_API_KEY:
+    if not config.chatai_api_key():
         sys.exit(
             "Missing credentials.\n"
-            "Set CHATAI_BASE_URL and CHATAI_API_KEY in your .env file "
+            "Set CHATAI_API_KEY in your .env file "
             "(copy .env.example to .env first)."
         )
-    return OpenAI(base_url=config.CHATAI_BASE_URL, api_key=config.CHATAI_API_KEY)
+    return OpenAI(base_url=config.chatai_base_url(), api_key=config.chatai_api_key())
 
 
 def list_models(client: OpenAI) -> None:

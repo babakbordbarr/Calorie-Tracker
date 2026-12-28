@@ -12,14 +12,10 @@ import streamlit as st
 import db
 from nutrition import lookup
 
-st.set_page_config(page_title="Baseline logger", page_icon="📝")
-st.title("📝 Baseline logger (no AI)")
-st.caption("Plain form: pick a food, enter grams. This is the comparison baseline.")
+st.title("Add by hand")
+st.caption("Pick a food and enter the grams. No AI on this page: it is the comparison baseline.")
 
-user = st.session_state.get("user_name")
-if not user:
-    st.warning("Set your name on the Home page first.")
-    st.stop()
+user = st.session_state["user_name"]
 
 # --- session state ---------------------------------------------------------
 if "baseline_cart" not in st.session_state:
@@ -37,11 +33,7 @@ cart: list[dict] = st.session_state.baseline_cart
 
 
 def _recalc(item: dict) -> None:
-    factor = item["grams"] / 100.0
-    item["kcal"] = round(item["per100"]["kcal"] * factor / 5) * 5
-    item["protein"] = round(item["per100"]["protein"] * factor, 1)
-    item["carbs"] = round(item["per100"]["carbs"] * factor, 1)
-    item["fat"] = round(item["per100"]["fat"] * factor, 1)
+    item.update(lookup.scale(item["per100"], item["grams"]))
 
 
 def _reset() -> None:
@@ -55,7 +47,7 @@ foods = lookup.load_fallback()
 names = [f["name"] for f in foods]
 
 st.subheader("Add a food")
-col_food, col_grams, col_add = st.columns([3, 1.2, 1])
+col_food, col_grams, col_add = st.columns([3, 1.4, 1.4], vertical_alignment="bottom")
 
 with col_food:
     selected_name = st.selectbox("Food", names, index=0)
@@ -68,14 +60,13 @@ with col_grams:
         max_value=2000.0,
         value=float(selected["default_grams"]),
         step=10.0,
+        format="%.0f",
         key=f"pick_grams_{selected_name}",
     )
 
 preview = lookup.lookup_item(selected_name, grams, use_off=False)
 with col_add:
-    st.write("")
-    st.write("")
-    if st.button("➕ Add to meal", type="primary", use_container_width=True):
+    if st.button("Add to meal", type="primary", width="stretch"):
         item = {
             "id": uuid.uuid4().hex[:8],
             "name": selected_name,
@@ -105,7 +96,7 @@ if not cart:
     st.info("Nothing added yet.")
 else:
     for item in list(cart):
-        c1, c2, c3, c4 = st.columns([3, 1.5, 1.5, 0.6])
+        c1, c2, c3, c4 = st.columns([3, 2, 1.3, 0.6], vertical_alignment="center")
         c1.write(f"**{item['name']}**")
         new_grams = c2.number_input(
             "grams",
@@ -114,6 +105,7 @@ else:
             value=float(item["grams"]),
             step=10.0,
             key=f"g_{item['id']}",
+            format="%.0f",
             label_visibility="collapsed",
         )
         if abs(new_grams - item["grams"]) > 0.01:
@@ -121,7 +113,7 @@ else:
             _recalc(item)
             st.session_state.baseline_corrections += 1
         c3.write(f"{item['kcal']:.0f} kcal")
-        if c4.button("✕", key=f"rm_{item['id']}", help="Remove item"):
+        if c4.button("", icon=":material/close:", key=f"rm_{item['id']}", help="Remove item"):
             cart.remove(item)
             st.session_state.baseline_corrections += 1
             st.rerun()
@@ -133,9 +125,9 @@ else:
 st.divider()
 meal_name = st.text_input("Meal name", value="Meal")
 
-col_save, col_reset = st.columns([1, 1])
-with col_save:
-    if st.button("💾 Save meal", type="primary", disabled=not cart):
+actions = st.container(horizontal=True)
+with actions:
+    if st.button("Save meal", type="primary", disabled=not cart):
         items = [
             {
                 "name": i["name"],
@@ -167,8 +159,8 @@ with col_save:
         _reset()
         st.rerun()
 
-with col_reset:
-    if st.button("🔄 Start over"):
+with actions:
+    if st.button("Start over"):
         _reset()
         st.rerun()
 
