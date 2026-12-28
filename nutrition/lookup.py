@@ -147,32 +147,54 @@ def lookup_off(query: str, timeout: float = 8.0) -> dict[str, Any] | None:
 
 
 # --- public API ------------------------------------------------------------
-def lookup_item(name: str, grams: float, use_off: bool = True) -> dict[str, Any] | None:
-    """Return a nutrition dict for `grams` of `name`, or None if not found."""
-    grams = float(grams)
-    food, score = lookup_fallback(name)
+def find_food(name: str, use_off: bool = True, strict: bool = False) -> dict[str, Any] | None:
+    """Return the values per 100 g for a food name, or None if not found.
+
+    `strict` accepts only an exact name or alias from the table. The chat uses it,
+    because a loose match can pick a wrong food ("protein shake" finds a fish).
+    """
+    query = _norm(name)
+    food = next((f for f in load_fallback() if _norm(f["name"]) == query), None)
+    score = 100
+    if food is None:
+        food, score = lookup_fallback(name, min_score=100 if strict else 45)
     source = "fallback"
-    matched = food["name"] if food else None
 
     if food is None and use_off:
-        off = lookup_off(name)
-        if off:
-            food = off
-            source = "openfoodfacts"
-            matched = off["name"]
+        food = lookup_off(name)
+        source = "openfoodfacts"
 
     if food is None:
         return None
-
-    factor = grams / 100.0
     return {
-        "name": name,
-        "matched_name": matched,
-        "grams": grams,
-        "kcal": round(food["kcal"] * factor / 5) * 5,  # nearest 5 kcal
-        "protein": round(food["protein"] * factor, 1),
-        "carbs": round(food["carbs"] * factor, 1),
-        "fat": round(food["fat"] * factor, 1),
+        "matched_name": food["name"],
+        "per100": {k: food[k] for k in ("kcal", "protein", "carbs", "fat")},
         "confidence": "high" if source == "fallback" and score >= 80 else "medium",
         "source": source,
+    }
+
+
+def scale(per100: dict[str, float], grams: float) -> dict[str, float]:
+    """Turn values per 100 g into values for `grams`."""
+    factor = float(grams) / 100.0
+    return {
+        "kcal": round(per100["kcal"] * factor / 5) * 5,  # nearest 5 kcal
+        "protein": round(per100["protein"] * factor, 1),
+        "carbs": round(per100["carbs"] * factor, 1),
+        "fat": round(per100["fat"] * factor, 1),
+    }
+
+
+def lookup_item(name: str, grams: float, use_off: bool = True) -> dict[str, Any] | None:
+    """Return a nutrition dict for `grams` of `name`, or None if not found."""
+    found = find_food(name, use_off)
+    if found is None:
+        return None
+    return {
+        "name": name,
+        "matched_name": found["matched_name"],
+        "grams": float(grams),
+        **scale(found["per100"], grams),
+        "confidence": found["confidence"],
+        "source": found["source"],
     }
